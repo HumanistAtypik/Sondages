@@ -1,0 +1,31 @@
+# Sondages · dépôt de durabilisation des travaux électoraux d’@HumanistAtypik
+
+Habité le 7 décembre 2026 sur sa commande : « mon dépôt sondage est à inonder de tout ce qui est à durabiliser, donc bcp de choses ». Vierge depuis sa création (janvier 2025), il devient le domicile durable des données, méthodes et questions issues des fils de pronostic électoral.
+
+## Téléo-objet
+
+Pronostiquer des scrutins (en cours : la présidentielle française de 2027) avec la méthode éprouvée sur les présidentielles brésiliennes 2014-2026, durabiliser chaque état arbitré, et suivre la dérive temporelle des évaluations.
+
+## Structure
+
+| Chemin | Contenu |
+|---|---|
+| pronostic-2027/pronostic.md | Le pronostic : liste finale vraisemblable, scénarios, contingences, défis |
+| pronostic-2027/candidats-2027.csv · .json · .md | La table @F des 44 entrées arbitrées (trois formats) |
+| pronostic-2027/veille.md | Journal de veille : jalons, événements datés, déclencheurs de ré-arbitrage |
+| pronostic-2027/medianes-bimensuelles.csv | Médianes bimensuelles Swipe Your President (27/03/25 → 19/11/26) |
+| pronostic-2027/medianes-45j.csv | Médianes glissantes 45 jours (fenêtre 17/10 → 30/11/2026, partiel) |
+| methode/docimologie-F.md | L’échelle @F : calibration, quantas, clauses, règles arbitrées |
+| methode/methode-pronostic.md | La méthode de pronostic (MOE effective, pondération, repli, passes adverses) |
+| questions-a-creuser.md | Questions ouvertes et sine die |
+
+## Règles de vie (arbitrées par @HumanistAtypik, 6-7 décembre 2026)
+
+1. **Datation-dérive** : chaque état de la table @F est daté ; sa fiabilité décroît avec le temps ; seuls les ré-arbitrages de sa main la rafraîchissent.
+2. **Cadence des ré-arbitrages** : à la liste officielle + sur proposition à la volée (indice de judiciosité remarqué à l’usage) + sur commande ponctuelle-éventuelle-variable.
+3. **Clause de judiciosité** : les règles gravées s’appliquent partout, lorsque possible ; tout cas de judiciosité potentielle d’application se demande, il ne s’exécute pas d’office.
+4. **Aucune écriture sans sa commande.**
+
+## Historique = versionnage
+
+Chaque commit est un état daté de la table ; les diffs entre commits racontent la dérive ; les ré-arbitrages sont des commits correctifs, motivés dans leur message.
