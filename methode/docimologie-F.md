@@ -39,3 +39,11 @@ Gravée le 7 décembre 2026 à partir des arbitrages d’@HumanistAtypik (prési
 ## Clause de judiciosité (sa commande de gravure)
 
 « partout, mais préciser "lorsque possible" et de me demander si application voulue ou non quand tu décelles cas de judiciosité potentielle » : les règles s’appliquent partout, lorsque possible ; tout cas de judiciosité potentielle se demande à l’arbitre, il ne s’exécute pas d’office.
+
+## Carte de biais de l’agent (arbitrée « partout » le 7 décembre 2026)
+
+La revue un à un des 44 a révélé les tendances systématiques de l’agent : sur-crédit de la marque institutionnelle, sous-crédit de l’appareil militant (Branco : lui +1, moi −3 ; Lassalle : lui +2, moi −1 ; Polony : lui +1, moi −3 ; de Villepin : lui +1, moi −2) ; et en miroir (Glucksmann : lui +2, moi +4 ; Roussel : lui 0, moi +3 ; Bertrand : lui −2, moi +2). Ses mots : « Partout mais comme indice de bonne réflexion, non comme néo-biais surrajouté aux conséquences imprévues. c’est une très bonne pratique et un signal de bonne tendance à systémico-permanento-variabiliser ».
+
+- Statut : indice de bonne réflexion, signal de bonne tendance, à systémico-permanento-variabiliser — jamais un néo-biais surrajouté aux conséquences imprévues.
+- Interdit dérivé : aucune correction mécanique opposée (sur-créditer l’appareil militant par réflexe serait commettre le biais miroir, faute nouvelle).
+- Usage : relecture à la passe adverse de chaque revue ; toute application judicieuse se demande à l’arbitre.

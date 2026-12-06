@@ -10,12 +10,15 @@ Pronostiquer des scrutins (en cours : la présidentielle française de 2027) ave
 
 | Chemin | Contenu |
 |---|---|
+| pronostic-2027/rapport-complet.md | Copie intégrale du rapport du 6-7 décembre 2026 (le canevas source, verbatim) |
 | pronostic-2027/pronostic.md | Le pronostic : liste finale vraisemblable, scénarios, contingences, défis |
 | pronostic-2027/candidats-2027.csv · .json · .md | La table @F des 44 entrées arbitrées (trois formats) |
 | pronostic-2027/veille.md | Journal de veille : jalons, événements datés, déclencheurs de ré-arbitrage |
 | pronostic-2027/medianes-bimensuelles.csv | Médianes bimensuelles Swipe Your President (27/03/25 → 19/11/26) |
 | pronostic-2027/medianes-45j.csv | Médianes glissantes 45 jours (fenêtre 17/10 → 30/11/2026, partiel) |
-| methode/docimologie-F.md | L’échelle @F : calibration, quantas, clauses, règles arbitrées |
+| pronostic-2027/sondages-bruts/ | Scores bruts par sondage et hypothèse (PrésiTracker ; premier lot : Tondelier, 10 sondages, 559 lignes) |
+| legislatives-2027/ouverture.md | Chantier législatives 2027 (ouverture, à vérifier) |
+| methode/docimologie-F.md | L’échelle @F : calibration, quantas, clauses, règles arbitrées, carte de biais de l’agent |
 | methode/methode-pronostic.md | La méthode de pronostic (MOE effective, pondération, repli, passes adverses) |
 | questions-a-creuser.md | Questions ouvertes et sine die |
 
