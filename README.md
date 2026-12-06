@@ -3,7 +3,6 @@
 Habité le 7 décembre 2026 sur sa commande : « mon dépôt sondage est à inonder de tout ce qui est à durabiliser, donc bcp de choses ». Vierge depuis sa création (janvier 2025), il devient le domicile durable des données, méthodes et questions issues des fils de pronostic électoral.
 
 ## Téléo-objet
-
 Pronostiquer des scrutins (en cours : la présidentielle française de 2027) avec la méthode éprouvée sur les présidentielles brésiliennes 2014-2026, durabiliser chaque état arbitré, et suivre la dérive temporelle des évaluations.
 
 ## Structure
@@ -29,6 +28,7 @@ Pronostiquer des scrutins (en cours : la présidentielle française de 2027) ave
 2. **Cadence des ré-arbitrages** : à la liste officielle + sur proposition à la volée (indice de judiciosité remarqué à l’usage) + sur commande ponctuelle-éventuelle-variable.
 3. **Clause de judiciosité** : les règles gravées s’appliquent partout, lorsque possible ; tout cas de judiciosité potentielle d’application se demande, il ne s’exécute pas d’office.
 4. **Aucune écriture sans sa commande.**
+5. **Axiome de perpectivation** (énoncé par @HumanistAtypik le 7 décembre 2026, gravé partout sur sa commande) : « chaque donnée est un paradigme sémiotico-informatique de toutes les autres. toutes ! donc si je tire un nœud de la toile cosmique, tout est perpectivé par cette actualisation de nœud, chacun en ce qui le concerne » — tout nœud tiré re-perpectivé la table @F tout entière, chaque entrée en ce qui la concerne ; fondement des règles 1 et 2. « perpectivé » est sa frappe néologique, jamais à corriger.
 
 ## Artefact étendard
 
