@@ -20,6 +20,7 @@ Pronostiquer des scrutins (en cours : la présidentielle française de 2027) ave
 | legislatives-2027/ouverture.md | Chantier législatives 2027 (ouverture, à vérifier) |
 | methode/docimologie-F.md | L’échelle @F : calibration, quantas, clauses, règles arbitrées, carte de biais de l’agent |
 | methode/methode-pronostic.md | La méthode de pronostic (MOE effective, pondération, repli, passes adverses) |
+| methode/protocole-revue-un-a-un.md | La revue un-à-un en protocole généralisé (version retravaillée, en arbitrage) |
 | questions-a-creuser.md | Questions ouvertes et sine die |
 
 ## Règles de vie (arbitrées par @HumanistAtypik, 6-7 décembre 2026)
@@ -28,6 +29,10 @@ Pronostiquer des scrutins (en cours : la présidentielle française de 2027) ave
 2. **Cadence des ré-arbitrages** : à la liste officielle + sur proposition à la volée (indice de judiciosité remarqué à l’usage) + sur commande ponctuelle-éventuelle-variable.
 3. **Clause de judiciosité** : les règles gravées s’appliquent partout, lorsque possible ; tout cas de judiciosité potentielle d’application se demande, il ne s’exécute pas d’office.
 4. **Aucune écriture sans sa commande.**
+
+## Artefact étendard
+
+Le téléo-objet du fil est porté vers l’extérieur par les deux objets, le canevas et ce dépôt (arbitré le 7 décembre 2026) ; la réévaluation de cette question est notée sine die (questions-a-creuser.md).
 
 ## Historique = versionnage
 
