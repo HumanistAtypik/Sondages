@@ -82,11 +82,11 @@ La distribution horaire des réponses : chaque plateforme CAWI enregistre l’ho
 
 Le détail par sondeur, les courbes dérivées et les débits par seconde vivent dans « modes-de-collecte-2027.md » du présent dossier.
 
-## La distribution des suffrages sur la journée du vote (ajouté le 8 décembre 2026, sa commande : « suffrages exprimés distribués (apres recherches scientifiques) sur la journée du vote et idem que pour realisation des sondages sauf que là on remplace reponses par suffrages. »)
+## La distribution des suffrages sur la journée du vote (ajouté le 8 décembre 2026, sa commande : « suffrages exprimés distribués (après recherches scientifiques) sur la journée du vote et idem que pour réalisation des sondages sauf que là on remplace réponses par suffrages. »)
 
 La {Seconde·s médiane·s de vote} est la seconde de la journée du scrutin où le cumul des suffrages exprimés franchit la moitié du total du jour. Machinerie jumelle de celle des {Réalisation·s de sondage·s} : mêmes trois états (attesté, dérivé, modélisé), même granularité constante par bloc d’heure, jamais inventée en dessous ; réponses remplacées par suffrages. La ligne du scrutin va de 08:00:00 à 19:00:00 : 39 600 secondes, toujours un dimanche.
 
-Règle de sa main (8 décembre 2026, caractère pour caractère) : « c'est le nombre de gens réels et non le % qui n'en est qu'une derivée, qui compte ! » Les grandeurs de base sont les gens réels ; les pourcentages n’en sont que des affichages dérivés.
+Règle de sa main (8 décembre 2026, caractère pour caractère) : « c’est le nombre de gens réels et non le % qui n’en est qu’une dérivée, qui compte ! » Les grandeurs de base sont les gens réels ; les pourcentages n’en sont que des affichages dérivés.
 
 Ancres attestées (pointages officiels à midi et à 17h, ministère de l’Intérieur, vérifiés le 8 décembre 2026) : premier tour 2022, 25,48 % à midi et 65,00 % à 17h ; second tour 2022, 26,41 % à midi et 63,23 % à 17h.
 
@@ -98,6 +98,6 @@ Débits modélisés par bloc, en gens réels par seconde (base : 48 747 876 insc
 
 À venir : la fouille scientifique du noyau d’arrivée (bimodal attendu : pic matinal, creux de midi, poussée de fin d’après-midi), corpus de calibration : les pointages midi/17h des onze présidentielles de la Cinquième République (1965 → 2022), littérature sur les courbes d’arrivée aux bureaux, données horaires étrangères.
 
-Le refus de l’écrasement (sa clarification du 8 décembre 2026, caractère pour caractère : « on garde la seconde médiane uniquement lorqu'on a besoin forcément d'un point de valeur·s unique, mais sinon on systématise le refus de cet ecrasement au profit du même systeme de ponderation distribuée par seconde selon nb suffrage exprimé que pour les reponses des sondages ») : la médiane n’est qu’une forme comprimée, gardée uniquement quand un {Point·s de valeur·s numérique·s} unique est forcément nécessaire ; l’objet premier est la distribution entière, chaque seconde portant son nombre réel de suffrages, comme chaque seconde de {Collecte·s de réponse·s de sondage·s} porte ses réponses.
+Le refus de l’écrasement (sa clarification du 8 décembre 2026, caractère pour caractère : « on garde la seconde médiane uniquement lorsqu’on a besoin forcément d’un point de valeur·s unique, mais sinon on systématise le refus de cet écrasement au profit du même système de pondération distribuée par seconde selon nb suffrages exprimés que pour les réponses des sondages ») : la médiane n’est qu’une forme comprimée, gardée uniquement quand un {Point·s de valeur·s numérique·s} unique est forcément nécessaire ; l’objet premier est la distribution entière, chaque seconde portant son nombre réel de suffrages, comme chaque seconde de {Collecte·s de réponse·s de sondage·s} porte ses réponses.
 
 Sources du 8 décembre 2026 : franceinfo (pointages et comptes du premier tour) ; TF1 Info, 20 Minutes, RMC (pointages du second tour) ; Conseil constitutionnel (comptes définitifs du second tour) ; ministère de l’Intérieur. L’architecture d’agrégation de ces grandeurs vit dans « points-de-valeur-inter-scrutin.md » du présent dossier.
