@@ -8,7 +8,7 @@ Pronostiquer la liste finale vraisemblable des candidats officialisés par le Co
 
 ## Réponse centrale
 
-**[{{Fiabilité·s}} = « sur du +3 », cliché du 6 décembre 2026, en perdition de fiabilité au gré de l’avancement du temps]** — la liste centrale est un cliché daté : la table @F perpectivée par le nœud « qui sera réellement candidat » (axiome de perpectivation, 7 décembre 2026). Tout nœud tiré la re-perpectivé, chaque entrée en ce qui la concerne ; seuls les ré-arbitrages de ta main la rafraîchissent.
+**[{{Fiabilité·s}} = « sur du (+ 3) », cliché du 6 décembre 2026, en perdition de fiabilité au gré de l’avancement du temps]** — la liste centrale est un cliché daté : la table @F perpectivée par le nœud « qui sera réellement candidat » (axiome de perpectivation, 7 décembre 2026). Tout nœud tiré la re-perpectivé, chaque entrée en ce qui la concerne ; seuls les ré-arbitrages de ta main la rafraîchissent.
 
 - **Effectif final attendu : 10 à 17 candidats officialisés** (central **13** ; précédents : 11 en 2017, 12 en 2022).
 - **Liste centrale (scénario S1)** : Mélenchon (LFI·ÉELV) · Arthaud (LO) · Glucksmann (PP·PS·GRS) · Lassalle (Résistons !) · Philippe (Horizons) · Le Pen (RN, sous contingence de cassation ; repli Bardella) · Zemmour (Reconquête) · Dupont-Aignan (DLF) · Lisnard (Nouvelle Énergie) · de Villepin (La France humaniste) · Polony · Branco (Les Ruches) · Roussel (PCF).
@@ -44,4 +44,4 @@ Le Pen 29,5-31 % · Mélenchon 17-17,5 % · Lisnard 13,5-16 % · Glucksmann 9-11
 
 ---
 
-Fiabilité de l’ensemble : « sur du +3 » au 6 décembre 2026, en perdition de fiabilité au fil du temps (datation-dérive, voir methode/docimologie-F.md). La table complète des 44 entrées : candidats-2027.csv, candidats-2027.json, candidats-2027.md.
+Fiabilité de l’ensemble : « sur du (+ 3) » au 6 décembre 2026, en perdition de fiabilité au fil du temps (datation-dérive, voir methode/docimologie-F.md). La table complète des 44 entrées : candidats-2027.csv, candidats-2027.json, candidats-2027.md.

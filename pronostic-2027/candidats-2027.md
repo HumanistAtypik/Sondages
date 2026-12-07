@@ -1,6 +1,6 @@
 # Table @F · Présidentielle 2027 (arbitrée le 6 décembre 2026)
 
-Fiabilité de l’ensemble : « sur du +3 » au jour de l’arbitrage, en perdition de fiabilité au fil du temps (datation-dérive) ; erreur bornée à (± 1) point par entrée. Calibration : (+ 4) ≥ 0,97 ; (+ 3) ≈ 0,85-0,97 ; (+ 2) ≈ 0,6-0,85 ; (+ 1) ≈ 0,5-0,6 ; 0 indécidable ; (− 1) ≈ 0,4-0,5 ; (− 2) ≈ 0,15-0,4 ; (− 3) ≈ 0,02-0,15 ; (− 4) < 0,02. Calibration possible en f/1 en parallèle de f/8, mais convertie selon f/8. et non l’inverse (ses mots, nuit du 7 au 8 décembre 2026 ; règle gravée à methode/docimologie-F.md).
+Fiabilité de l’ensemble : « sur du (+ 3) » au jour de l’arbitrage, en perdition de fiabilité au fil du temps (datation-dérive) ; erreur bornée à (± 1) point par entrée. Calibration : (+ 4) ≥ 0,97 ; (+ 3) ≈ 0,85-0,97 ; (+ 2) ≈ 0,6-0,85 ; (+ 1) ≈ 0,5-0,6 ; 0 indécidable ; (− 1) ≈ 0,4-0,5 ; (− 2) ≈ 0,15-0,4 ; (− 3) ≈ 0,02-0,15 ; (− 4) < 0,02. Calibration possible en f/1 en parallèle de f/8, mais convertie selon f/8. et non l’inverse (ses mots, nuit du 7 au 8 décembre 2026 ; règle gravée à methode/docimologie-F.md).
 
 | Rang | Candidature | Parti | @F arbitré | Ma suggestion | Méta |
 |---|---|---|---|---|---|
