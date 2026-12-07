@@ -28,6 +28,17 @@ Tous les pondérateurs sont normalisés in fine sur une échelle comparable avan
 
 Adossement à la science établie (sa règle du 5 octobre 2026) : la pondération par récence est la norme de l’agrégation bayésienne des sondages (Jackman 2005 : effets maison et décroissance temporelle ; la ligne par seconde généralise la décroissance à la seconde près) ; la pondération hiérarchique multi-critères normalisée a sa science (procédé analytique hiérarchique de Saaty, 1980) ; et un échantillon par quotas, sans tirage aléatoire, n’a pas de marge d’erreur au sens strict (rapport AAPOR 2013 sur les échantillons non probabilistes).
 
+## Le lissage glissera de goutte d’eau en goutte d’eau (sa parole du 8 décembre 2026)
+
+Sa parole, caractère pour caractère (transcription corrigée de sa dictée) : « tu comprends donc que la courbe lissée par régression locale ou autre méthode (note : à définir, dont multiméthodes pourquoi pas ??? non ?) glissera non pas de nénuphar en nénuphar mais de goutte d’eau en goutte d’eau, chacune d’elles pondérée finement, entre autres grâce à la distrib que tu viens d’esquisser »
+
+Règles dérivées le soir même :
+
+- le lissage lit la grille des secondes, il ne la remplace pas : le nénuphar (l’ancrage mesuré : pointage officiel du jour du vote, bloc d’une heure, jour attesté du corpus) est un point d’étalonnage, jamais un échelon obligé de la courbe ; la goutte (chaque seconde) reste porteuse de son nombre réel de gens et de ses pondérateurs, le refus de l’écrasement s’applique au lissage lui-même ;
+- la méthode reste à définir par son arbitrage (question sine die n°6) : candidates multiméthodes, chaque lisseur une vue de la même surface, coté @F puis métapondéré in fine, à l’image du procédé multicritère de Saaty déjà gravé ;
+- garde d’adossement (sa règle du 5 octobre 2026) : la régression locale est une science établie (Cleveland 1979 pour LOESS, lissage par noyau, splines, processus gaussiens), mais nul lissage ne crée de l’information : les gouttes sont aujourd’hui modélisées (noyau horaire SurveyMonkey renormalisé, charge des jours), la courbe lissée hérite leur @F et son enveloppe d’incertitude ne peut jamais être plus étroite que celle des gouttes ;
+- premières surfaces de glissement : la distrib esquisée ce soir (Toluna Harris v11, 2-3 décembre 2026) pour les {Collecte·s de réponse·s de sondage·s} ; les paliers 2022 pour les suffrages, en attente du noyau d’arrivée (fouille à venir).
+
 ## Un jour, une fouille
 
 Sa commande : « il faudra aussi un jour fouiller la planete entiere pour arbitrer l'enjeu des marges d'erreurs vs methode redressement par quotas... et en faire là encore un pondérateur distinct » : tâche notée, pas lancée.

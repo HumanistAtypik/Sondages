@@ -8,6 +8,7 @@
 4. **Réévaluation de l’artefact étendard** : le téléo-objet du fil est porté aujourd'hui par les deux (le canevas et ce dépôt) ; réévaluer un jour cette question. Ses mots : « note de reeval cette question dans les sine die ».
 5. **L’@F de chaque coprésence par paires de candidats** (premier tour seul, pour l’instant) : évaluer aussi la fiabilité de chaque paire de candidatures coprésentes, puis agréger in fine les @F individuels avec la moyenne des @F de chaque candidature au sein des duels, d’une manière judicieuse à phosphorer. Ses mots du 8 décembre 2026, caractère pour caractère : « tu remarqueras et noteras de bien penser dans les tâches sine die à évaluer aussi la f de chaque coprésence par paires de candidats. On ne parle pour l’instant que du premier tour bien sûr, hein ! Puis on agrégera in fine les f individuels avec la moyenne des f de chaque candidature au sein des duels, d’une manière judicieuse à phosphorer alors. »
 
+6. **La méthode de lissage de la courbe des secondes** : régression locale ou autre, dont multiméthodes ; chaque lisseur coté @F comme une vue de la même surface, métapondération in fine de sa main. Ses mots du 8 décembre 2026, caractère pour caractère : « note : à définir, dont multiméthodes pourquoi pas ??? non ? ».
 
 ## Ouvertes, datées (6 décembre 2026)
 
