@@ -19,6 +19,16 @@ Collectés le 6 décembre 2026 via PrésiTracker (81 tests au total pour Tondeli
 | Elabe | 12-13 nov 2026 | 1 500 | commission-des-sondages.fr, notice du 14 nov (10375) |
 | OpinionWay (CNews) | 10-12 nov 2026 | 964 | commission-des-sondages.fr, notice du 12 nov (10371) |
 
+## Deuxième lot : Cluster17, 12 sondages présidentiels depuis 2022 (541 lignes)
+
+Collectés le 8 décembre 2026, sur sa commande « commence par choper tous les c17 depuis 1er t 22 » puis « Calcule tous les points de données. Pour chacune des candidatures, de chacune des configurations, de chacun des douze sondages C17 présidentiels depuis 22. » Fichier : cluster17-presidentielle-depuis-2022.csv, 14 colonnes : sondeur, commanditaire, terrain, echantillon, tour, hypothese_testee, candidat, parti, score, base, effectif_utile, indicateur, source, url_source.
+
+Périmètre (12 sondages) : rejeu inter-tour 9599 (17-18 avril 2022) ; rejeu post-élection (4-6 novembre 2022) ; Le Point, 4 hypothèses (30 septembre-1er octobre 2025, notice 9990) ; baromètre des personnalités Le Point (8-9 juillet 2026, notice 10228, 37 personnalités, aucune hypothèse de vote) ; Le Grand Continent (22-24 juillet 2026, 10246) ; Le Point (31 août-1er septembre 2026, 10251) ; Politico vague 1 (15-16 septembre 2026, 10273) ; Le Point (14-15 octobre 2026, 10325) ; Politico vague 2 (19-22 octobre 2026, 10339) ; Politico (9-10 novembre 2026, 10368) ; Politico (24-26 novembre 2026, 10404) ; baromètre du rejet vague 3 (30 novembre-1er décembre 2026, article du 3 déc, notice pas encore au registre). Les volets « rejet » des vagues 1 et 2 du baromètre du rejet (mêmes terrains que les 15-16 sept et 19-22 oct) sont dans le corpus.
+
+Sources : jeu Sondax (data.gouv.fr, 6ab6292e71cdcf398a7d62ed, ressource 6b97e100-6031-42e0-9c93-aeb9dd49ef0d) pour les hypothèses des sept vagues 2026 ; notices de la Commission des sondages (9599, 9990, 10228, 10246, 10251, 10273, 10325, 10339, 10368, 10404) ; PDF cluster17.com pour les baromètres du rejet ; articles cluster17.com pour le rejeu de novembre 2022 et la vague 3.
+
+Bases : la colonne base distingue brut, redressé et publié ; echantillon = inscrits (convention Sondax) ; effectifs utiles gravés quand publiés (9599 : 1 904 ; 9990 : 924/907/911/924 ; 10273 : 1 337/1 342/1 341 ; 10325 : 813 à 852). Lacunes déclarées : table par candidat du 1er tour rejoué 9599 (question posée, non publiée) ; notice du rejeu de novembre 2022 introuvable en texte ouvert ; 4 personnalités non chiffrées en vague 3 du rejet (Philippe, Villepin, Hollande, Roussel) ; partis « - » quand non identifiables.
+
 ## Lacune déclarée
 
 Le jeu brut Sondax (61 sondages, 27 fév-3 déc 2026, 9 instituts) avait été intégré en agrégats au rapport du 6 déc, mais son niveau ligne à ligne a été perdu par la compaction du fil : à re-collecter sur commande (source : data.gouv.fr, jeu « Sondax · tous les sondages d’intentions de vote, élection présidentielle 2027 »).
