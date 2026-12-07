@@ -4,7 +4,7 @@
 
 ## La question
 
-Pronostiquer la liste finale vraisemblable des candidats officialisés par le Conseil constitutionnel, puis chiffrer chaque candidature sur l’échelle @F (−4 à +4) de réalisation de son officialisation, chaque suggestion étant soumise à méta-évaluation (−4 à +1, clause d’auto-autorisation) puis arbitrée par le nomothète en quanta nus.
+Pronostiquer la liste finale vraisemblable des candidats officialisés par le Conseil constitutionnel, puis chiffrer chaque candidature sur l’échelle @F ((− 4) à (+ 4)) de réalisation de son officialisation, chaque suggestion étant soumise à méta-évaluation ((− 4) à (+ 1), clause d’auto-autorisation) puis arbitrée par le nomothète en quanta nus.
 
 ## Réponse centrale
 

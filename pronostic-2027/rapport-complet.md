@@ -12,7 +12,7 @@ type: "text/markdown"
 
 ## 1. La question posée
 
-Pronostiquer la **liste finale vraisemblable des candidats officialisés** pour le premier tour de l'élection présidentielle de 2027, sans doublon équi-partisan ni candidature stratégiquement farfelue, puis chiffrer chaque candidature sur l'échelle **@F de −4 à +4** (réalisation de son officialisation par le Conseil constitutionnel), la classer par @F décroissant, et soumettre chaque suggestion à une **méta-évaluation de −4 à +1** (clause d'auto-autorisation : plafonnée à +1, au-delà seul le nomothète arbitre).
+Pronostiquer la **liste finale vraisemblable des candidats officialisés** pour le premier tour de l'élection présidentielle de 2027, sans doublon équi-partisan ni candidature stratégiquement farfelue, puis chiffrer chaque candidature sur l'échelle **@F de (− 4) à (+ 4)** (réalisation de son officialisation par le Conseil constitutionnel), la classer par @F décroissant, et soumettre chaque suggestion à une **méta-évaluation de (− 4) à (+ 1)** (clause d'auto-autorisation : plafonnée à (+ 1), au-delà seul le nomothète arbitre).
 
 ## 2. Résumé exécutif
 
@@ -64,7 +64,7 @@ Pronostiquer la **liste finale vraisemblable des candidats officialisés** pour 
 ### 4.5 Recensement des candidatures (croisé, au 6 décembre 2026)
 
 - **Poligraph** (4 déc) : 40 annoncées, 10 retirées (Autain, Bardella, Bouamrane, Faure, Guedj, Maurel, Royal, Ruffin, Verdier, Wauquiez) ; **Candidator** (6 déc) : 39 en lice, 5 pressenties, 24 retirées, avec 3 déclarés supplémentaires (Bonnal, Herlin, Mourguy).
-- **Univers retenu : 42-43 déclarées non retirées** (+ divergence de comptage ±1 à 4 sur les profils marginaux, déclarée) + 2 pressenties crédibles (Riner, Lassalle). Tondelier reste déclarée au 6 décembre, retrait attendu le 13.
+- **Univers retenu : 42-43 déclarées non retirées** (+ divergence de comptage (± 1) à 4 sur les profils marginaux, déclarée) + 2 pressenties crédibles (Riner, Lassalle). Tondelier reste déclarée au 6 décembre, retrait attendu le 13.
 - Exclusions étiquetées : Ruffin et les autres retraits (auto-retraits, hors mandat) ; Hollande et Knafo (testés en sondages, non candidates déclarées) ; Bardella (retrait du 24 juin, maintenu en scénario de repli RN).
 
 ## 5. Scénarios structurants (h(n) explicites)
@@ -76,70 +76,70 @@ Pronostiquer la **liste finale vraisemblable des candidats officialisés** pour 
 
 - **Vainqueur de la primaire (si S1)** : Lisnard h ≈ 0,45 (momentum : 2,5 % le 10 septembre → 9 % le 19 novembre en médiane ; 16 % Harris le 3 déc ; marchés prédictifs ~22 %) · Retailleau h ≈ 0,30 · Attal h ≈ 0,25 (effondrement : 18 → 6,3 %).
 - **Le Pen bloquée avant l'officialisation** (cassation défavorable et CC infrangible) : h ≈ 0,25-0,30 → substitution **Bardella** (le RN ne reste pas sans candidat : h ≈ 0,9).
-- **Borne basse du pronostic (10 candidats)** : S1 + Le Pen bloquée sans substitution à temps + échecs aux parrainages de deux ou trois des entrants arbitrés à +1 (de Villepin, Polony, Branco).
+- **Borne basse du pronostic (10 candidats)** : S1 + Le Pen bloquée sans substitution à temps + échecs aux parrainages de deux ou trois des entrants arbitrés à (+ 1) (de Villepin, Polony, Branco).
 - **Borne haute (17 candidats)** : S2 + Le Pen passe + Retailleau et Attal en course + passage des zéros avec présupposé négatif (Riner s'il déclare, Cazeneuve, Asselineau, Batho, Kazib).
 - **Effectif central** : 13, h ≈ 0,5 (toutes configurations confondues), cohérent avec l'arbitrage @F de la section 7.
 
 ## 6. Tableau classé @F (pronostic d'officialisation, arbitré un à un · 44 entrées = 42-43 déclarées + 2 pressenties)
 
-Chaque @F a été **suggéré après recherche ciblée et sémiotisation**, méta-évalué de −4 à +1 (clause d'auto-autorisation), **puis arbitré par le nomothète en quanta nus** lors de la revue du 6 décembre 2026. Les sous-groupes de micro-candidatures ont été arbitrés **par dérogation, en son nom**, d'après sa logique d'arbitrage révélée dans le fil. Le tableau garde la trace complète : arbitrage, ma suggestion initiale, ma méta.
+Chaque @F a été **suggéré après recherche ciblée et sémiotisation**, méta-évalué de (− 4) à (+ 1) (clause d'auto-autorisation), **puis arbitré par le nomothète en quanta nus** lors de la revue du 6 décembre 2026. Les sous-groupes de micro-candidatures ont été arbitrés **par dérogation, en son nom**, d'après sa logique d'arbitrage révélée dans le fil. Le tableau garde la trace complète : arbitrage, ma suggestion initiale, ma méta.
 
 | # | Candidature | Parti | Sémiotisation (état vérifié au 6 déc 2026) | @F arbitré | Ma sugg. | Méta |
 |---|---|---|---|---|---|---|
-| 1 | **Jean-Luc Mélenchon** | LFI·ÉELV | Déclaré le 3 mai 2026 ; accord de coalition LFI-ÉELV du 30 nov ; 17-17,5 % : fait social accompli, arrondi assumé avec toi | **+4** | +4 | +1 |
-| 2 | **Nathalie Arthaud** | LO | Ligne trotskyste présente à chaque présidentielle depuis 1974 ; 576 parrainages en 2022 | **+3** | +3 | +1 |
-| 3 | **Raphaël Glucksmann** | PP·PS·GRS | Désigné le 11 oct (66,17 %) par la primaire Choisir 2027, investiture solennelle de trois partis du NFP | **+2** | +4 | +1 |
-| 4 | **Jean Lassalle** | Résistons ! (pressenti) | 2017 ✓, 2022 ✓ ; cagnotte ouverte le 10 juil 2026, ~250 parrainages revendiqués, opération de démarchage au congrès des maires (24-26 nov) | **+2** | −1 | −1 |
-| 5 | **Édouard Philippe** | Horizons | Déclaré depuis sept 2024 ; réseau d'élus dense ; l'effondrement sondagier (23 → 6-7,5 %) ne touche pas l'officialisation | **+1** | +3 | +1 |
-| 6 | **Marine Le Pen** | RN | Éligible en l'état (partie ferme réputée purgée au 30 juin 2026) ; contingence cassation documentée, h ≈ 0,25-0,30 | **+1** | +2 | +1 |
-| 7 | **Éric Zemmour** | Reconquête | Officialisé le 17 sept 2026 sur BFMTV ; 2022 ✓ (742 parrainages) ; réseau affaibli (départ de M. Maréchal) | **+1** | +2 | 0 |
-| 8 | **Nicolas Dupont-Aignan** | DLF | 2017 ✓, 2022 ✓ (600 parrainages) : réseau d'élus démontré deux fois | **+1** | +2 | 0 |
-| 9 | **David Lisnard** | Nouvelle Énergie | Déclaré le 31 mars ; flambée 2,5 → 16 % ; présence finale conditionnée à la primaire (P ≈ 0,63) | **+1** | +2 | 0 |
-| 10 | **Dominique de Villepin** | La France humaniste | Déclaré le 20 nov 2026 ; ~300 promesses, 78 000 adhérents revendiqués, 100 permanents ; précédent d'échec des parrainages en **2012** (et non 2007, corrigé) | **+1** | −2 | −1 |
-| 11 | **Natacha Polony** | conservatrice | Déclarée le 14 oct 2026 ; 174 promesses le 1ᵉʳ nov → ~250 le 24 nov → ~300 le 6 déc ; soutien de Jean-Pierre Chevènement | **+1** | −3 | −1 |
-| 12 | **Juan Branco** | Les Ruches | Déclaré le 19 déc 2025 ; 134 cellules, kit de parrainages, tente au Salon des maires ; jamais testé en sondage ; réquisitoire du 6 août 2026 demandant son procès pour viol | **+1** | −3 | 0 |
-| 13 | **Fabien Roussel** | PCF | Désigné le 6 sept 2026 ; réseau communiste éprouvé (2022 ✓) : indicibilité paritaire arbitrée | **0** | +3 | +1 |
-| 14 | **Bruno Retailleau** | LR | Désigné le 19 avril ; machine LR ; en primaire commune (P ≈ 0,53) | **0** | +1 | 0 |
-| 15 | **Teddy Riner** | pressenti | Non déclaré ; réseau politique nul ; aura réelle (4 % en médiane 45 j) | **−1** | 0 | 0 |
-| 16 | **Gabriel Attal** | Renaissance | Primaire commune, vainqueur improbable (h ≈ 0,25) ; effondrement 18 → 3-5 % | **−1** | −1 | 0 |
-| 17 | **Bernard Cazeneuve** | La Convention | Ex-Premier ministre ; appareil minuscule ; jamais testé en sondage | **−1** | −1 | −1 |
-| 18 | **François Asselineau** | UPR | 2012 ✗ ; **2017 ✓** (587 parrainages, 0,92 %) ; 2022 ✗ (293/500) ; UPR intacte mais refroidissement structurel des maires (36 → 34 → 32 % de signataires élus) | **−1** | 0 | 0 |
-| 19 | **Delphine Batho** | Générations écologie | Déclarée le 25 nov 2025 ; investie GE ; « plusieurs dizaines » de signatures seulement | **−1** | −2 | −1 |
-| 20 | **Anasse Kazib** | Révolution permanente | Déclaré le 1ᵉʳ juin 2026 ; échec 2022 (160/500) | **−1** | −3 | −1 |
-| 21 | **Xavier Bertrand** | La France audacieuse | Président de région, réseau d'élus réel ; mais signal mince, aucune mesure récente sérieuse | **−2** | +2 | −1 |
-| 22 | **Selma Labib** | NPA-R | Déclarée le 17 juin 2026 ; NPA fragmenté depuis la scission | **−2** | −2 | −1 |
-| 23 | **Florian Philippot** | Les Patriotes | Déclaré le 9 mai 2026 ; 2022 : 1 seul parrainage | **−2** | −3 | −1 |
-| 24 | **Gilles Platret** | droite souverainiste | Déclaré le 8 oct 2026 (identité corrigée : Gilles, et non Sébastien) ; maire de Chalon-sur-Saône ; tour de France ; aucun décompte publié | **−2** | −3 | −1 |
-| 25 | **Olivier Becht** | Agir | Déclaré le 24 sept 2026 ; « Le Projet France » ; promesses « nombreuses » mais non chiffrées | **−2** | −3 | −1 |
-| 26 | **Mira Markovic** | Parti animaliste | Désignée par son parti (identité précisée : Mira) ; ex-conseillère de Paris ; premier meeting le 14 nov ; précédent Thouy 139/500 en 2022 | **−2** | −4 | −1 |
-| 27 | **Marine Tondelier** | ÉELV | Accord LFI-ÉELV du 30 nov ; consultation des adhérents du 10-13 déc : l'« formalité » a été éprouvée (l'aile du non s'exclut elle-même : Jadot et Iordanoff partis ; Tondelier et Rousseau font campagne pour le oui) ; à 1 % chez Harris (2-3 déc) | **−3** | −4 | −1 |
-| 28 | **SG-α · Mikolajczak (Équinoxe, 6 500 adhérents revendiqués) · Rohou (MEI, précédent Waechter 1995 ✗) · Egger (Solution démocratique, née d'Espoir RIC)** | micros-appareils structurés | Les seuls appareils du lot micro ; zéro élu, zéro histoire électorale passée | **−3** (par dérogation, en ton nom) | −4 | −1 |
-| 29 | **Francis Lalanne** | France Libre | Déclaré le 19 août 2026 ; soutien de Dieudonné ; inéligibilité (comptes 2024 non déposés) expirée en octobre 2026 ; 0,59 % aux législatives 2022 ; jamais testé en sondage | **−4** | −4 | −1 |
-| 30 | **SG-β · Mathieu (12 000 km à vélo depuis avril) · Billetdoux (auteur, ONG, sept 2025) · Mlekuz (participatif) · Bonnal (citoyen, seule du groupe testée : 1 hypothèse)** | candidats citoyens de terrain | Effort réel et presse régionale ; zéro réseau d'élus | **−4** (par dérogation, en ton nom) | −4 | 0 |
-| 31 | **SG-γ · Mourguy (UDG, déjà candidat en 2007) · Herlin (économiste, « des bitcoins et des prisons ») · Legendre · Dubuisson · Collovati · Chevé** | essayistes et professionnels | Sans appareil national ; la déclaration de Chevé est la plus floue du recensement | **−4** (par dérogation, en ton nom) | −4 | −1 |
-| 32 | **SG-δ+ε · Durif (2017 ✗, « Christ cosmique ») · Tinland (2017 ✗, 2022 ✗, 3ᵉ candidature) · Revillon d'Apreval (REVODEMO)** | récidivistes de l'échec et quasi-introuvables | Doubles échecs de parrainages documentés ; la catégorie la plus certaine du champ | **−4** (par dérogation, en ton nom) | −4 | +1 |
+| 1 | **Jean-Luc Mélenchon** | LFI·ÉELV | Déclaré le 3 mai 2026 ; accord de coalition LFI-ÉELV du 30 nov ; 17-17,5 % : fait social accompli, arrondi assumé avec toi | **(+ 4)** | (+ 4) | +1 |
+| 2 | **Nathalie Arthaud** | LO | Ligne trotskyste présente à chaque présidentielle depuis 1974 ; 576 parrainages en 2022 | **(+ 3)** | (+ 3) | +1 |
+| 3 | **Raphaël Glucksmann** | PP·PS·GRS | Désigné le 11 oct (66,17 %) par la primaire Choisir 2027, investiture solennelle de trois partis du NFP | **(+ 2)** | (+ 4) | +1 |
+| 4 | **Jean Lassalle** | Résistons ! (pressenti) | 2017 ✓, 2022 ✓ ; cagnotte ouverte le 10 juil 2026, ~250 parrainages revendiqués, opération de démarchage au congrès des maires (24-26 nov) | **(+ 2)** | (− 1) | −1 |
+| 5 | **Édouard Philippe** | Horizons | Déclaré depuis sept 2024 ; réseau d'élus dense ; l'effondrement sondagier (23 → 6-7,5 %) ne touche pas l'officialisation | **(+ 1)** | (+ 3) | +1 |
+| 6 | **Marine Le Pen** | RN | Éligible en l'état (partie ferme réputée purgée au 30 juin 2026) ; contingence cassation documentée, h ≈ 0,25-0,30 | **(+ 1)** | (+ 2) | +1 |
+| 7 | **Éric Zemmour** | Reconquête | Officialisé le 17 sept 2026 sur BFMTV ; 2022 ✓ (742 parrainages) ; réseau affaibli (départ de M. Maréchal) | **(+ 1)** | (+ 2) | 0 |
+| 8 | **Nicolas Dupont-Aignan** | DLF | 2017 ✓, 2022 ✓ (600 parrainages) : réseau d'élus démontré deux fois | **(+ 1)** | (+ 2) | 0 |
+| 9 | **David Lisnard** | Nouvelle Énergie | Déclaré le 31 mars ; flambée 2,5 → 16 % ; présence finale conditionnée à la primaire (P ≈ 0,63) | **(+ 1)** | (+ 2) | 0 |
+| 10 | **Dominique de Villepin** | La France humaniste | Déclaré le 20 nov 2026 ; ~300 promesses, 78 000 adhérents revendiqués, 100 permanents ; précédent d'échec des parrainages en **2012** (et non 2007, corrigé) | **(+ 1)** | (− 2) | −1 |
+| 11 | **Natacha Polony** | conservatrice | Déclarée le 14 oct 2026 ; 174 promesses le 1ᵉʳ nov → ~250 le 24 nov → ~300 le 6 déc ; soutien de Jean-Pierre Chevènement | **(+ 1)** | (− 3) | −1 |
+| 12 | **Juan Branco** | Les Ruches | Déclaré le 19 déc 2025 ; 134 cellules, kit de parrainages, tente au Salon des maires ; jamais testé en sondage ; réquisitoire du 6 août 2026 demandant son procès pour viol | **(+ 1)** | (− 3) | 0 |
+| 13 | **Fabien Roussel** | PCF | Désigné le 6 sept 2026 ; réseau communiste éprouvé (2022 ✓) : indicibilité paritaire arbitrée | **0** | (+ 3) | +1 |
+| 14 | **Bruno Retailleau** | LR | Désigné le 19 avril ; machine LR ; en primaire commune (P ≈ 0,53) | **0** | (+ 1) | 0 |
+| 15 | **Teddy Riner** | pressenti | Non déclaré ; réseau politique nul ; aura réelle (4 % en médiane 45 j) | **(− 1)** | 0 | 0 |
+| 16 | **Gabriel Attal** | Renaissance | Primaire commune, vainqueur improbable (h ≈ 0,25) ; effondrement 18 → 3-5 % | **(− 1)** | (− 1) | 0 |
+| 17 | **Bernard Cazeneuve** | La Convention | Ex-Premier ministre ; appareil minuscule ; jamais testé en sondage | **(− 1)** | (− 1) | −1 |
+| 18 | **François Asselineau** | UPR | 2012 ✗ ; **2017 ✓** (587 parrainages, 0,92 %) ; 2022 ✗ (293/500) ; UPR intacte mais refroidissement structurel des maires (36 → 34 → 32 % de signataires élus) | **(− 1)** | 0 | 0 |
+| 19 | **Delphine Batho** | Générations écologie | Déclarée le 25 nov 2025 ; investie GE ; « plusieurs dizaines » de signatures seulement | **(− 1)** | (− 2) | −1 |
+| 20 | **Anasse Kazib** | Révolution permanente | Déclaré le 1ᵉʳ juin 2026 ; échec 2022 (160/500) | **(− 1)** | (− 3) | −1 |
+| 21 | **Xavier Bertrand** | La France audacieuse | Président de région, réseau d'élus réel ; mais signal mince, aucune mesure récente sérieuse | **(− 2)** | (+ 2) | (− 1) |
+| 22 | **Selma Labib** | NPA-R | Déclarée le 17 juin 2026 ; NPA fragmenté depuis la scission | **(− 2)** | (− 2) | −1 |
+| 23 | **Florian Philippot** | Les Patriotes | Déclaré le 9 mai 2026 ; 2022 : 1 seul parrainage | **(− 2)** | (− 3) | −1 |
+| 24 | **Gilles Platret** | droite souverainiste | Déclaré le 8 oct 2026 (identité corrigée : Gilles, et non Sébastien) ; maire de Chalon-sur-Saône ; tour de France ; aucun décompte publié | **(− 2)** | (− 3) | −1 |
+| 25 | **Olivier Becht** | Agir | Déclaré le 24 sept 2026 ; « Le Projet France » ; promesses « nombreuses » mais non chiffrées | **(− 2)** | (− 3) | −1 |
+| 26 | **Mira Markovic** | Parti animaliste | Désignée par son parti (identité précisée : Mira) ; ex-conseillère de Paris ; premier meeting le 14 nov ; précédent Thouy 139/500 en 2022 | **(− 2)** | (− 4) | −1 |
+| 27 | **Marine Tondelier** | ÉELV | Accord LFI-ÉELV du 30 nov ; consultation des adhérents du 10-13 déc : l'« formalité » a été éprouvée (l'aile du non s'exclut elle-même : Jadot et Iordanoff partis ; Tondelier et Rousseau font campagne pour le oui) ; à 1 % chez Harris (2-3 déc) | **(− 3)** | (− 4) | −1 |
+| 28 | **SG-α · Mikolajczak (Équinoxe, 6 500 adhérents revendiqués) · Rohou (MEI, précédent Waechter 1995 ✗) · Egger (Solution démocratique, née d'Espoir RIC)** | micros-appareils structurés | Les seuls appareils du lot micro ; zéro élu, zéro histoire électorale passée | **(− 3)** (par dérogation, en ton nom) | (− 4) | −1 |
+| 29 | **Francis Lalanne** | France Libre | Déclaré le 19 août 2026 ; soutien de Dieudonné ; inéligibilité (comptes 2024 non déposés) expirée en octobre 2026 ; 0,59 % aux législatives 2022 ; jamais testé en sondage | **(− 4)** | (− 4) | −1 |
+| 30 | **SG-β · Mathieu (12 000 km à vélo depuis avril) · Billetdoux (auteur, ONG, sept 2025) · Mlekuz (participatif) · Bonnal (citoyen, seule du groupe testée : 1 hypothèse)** | candidats citoyens de terrain | Effort réel et presse régionale ; zéro réseau d'élus | **(− 4)** (par dérogation, en ton nom) | (− 4) | 0 |
+| 31 | **SG-γ · Mourguy (UDG, déjà candidat en 2007) · Herlin (économiste, « des bitcoins et des prisons ») · Legendre · Dubuisson · Collovati · Chevé** | essayistes et professionnels | Sans appareil national ; la déclaration de Chevé est la plus floue du recensement | **(− 4)** (par dérogation, en ton nom) | (− 4) | −1 |
+| 32 | **SG-δ+ε · Durif (2017 ✗, « Christ cosmique ») · Tinland (2017 ✗, 2022 ✗, 3ᵉ candidature) · Revillon d'Apreval (REVODEMO)** | récidivistes de l'échec et quasi-introuvables | Doubles échecs de parrainages documentés ; la catégorie la plus certaine du champ | **(− 4)** (par dérogation, en ton nom) | (− 4) | (+ 1) |
 
-**Lecture de l'arbitrage** : ta main a corrigé ma prudence **vers le haut** (Branco −3 → +1, Markovic −4 → −2, Lassalle −1 → +2, Polony −3 → +1, de Villepin −2 → +1, Kazib −3 → −1) et **vers le bas** (Glucksmann +4 → +2, Roussel +3 → 0, Retailleau +1 → 0, Riner 0 → −1, Bertrand +2 → −2) ; l'Asselineau, après vérification à neuf (2017 ✓, 587 parrainages), tu l'as toi-même réévalué de 0 à −1 au vu de la perte −294 (587 → 293) et du refroidissement structurel des maires.
+**Lecture de l'arbitrage** : ta main a corrigé ma prudence **vers le haut** (Branco (− 3) → (+ 1), Markovic (− 4) → (− 2), Lassalle (− 1) → (+ 2), Polony (− 3) → (+ 1), de Villepin (− 2) → (+ 1), Kazib (− 3) → (− 1)) et **vers le bas** (Glucksmann (+ 4) → (+ 2), Roussel (+ 3) → 0, Retailleau (+ 1) → 0, Riner 0 → (− 1), Bertrand (+ 2) → (− 2)) ; l'Asselineau, après vérification à neuf (2017 ✓, 587 parrainages), tu l'as toi-même réévalué de 0 à (− 1) au vu de la perte −294 (587 → 293) et du refroidissement structurel des maires.
 
-**Note de défi méthodologique** : les @F +4 et −4 sont des arrondis assumés (aucune probabilité n'atteint strictement 1 ou 0 avant l'événement) ; la clause d'auto-autorisation plafonne ma méta-évaluation à +1 : seul ton arbitrage peut dire plus. Le quantum +1 de Branco est consigné tel quel, quatre crans au-dessus de ma suggestion, sans ancrage factuel trouvé de ma main : trace d'une divergence enregistrée, non d'un accord.
+**Note de défi méthodologique** : les @F (+ 4) et (− 4) sont des arrondis assumés (aucune probabilité n'atteint strictement 1 ou 0 avant l'événement) ; la clause d'auto-autorisation plafonne ma méta-évaluation à (+ 1) : seul ton arbitrage peut dire plus. Le quantum (+ 1) de Branco est consigné tel quel, quatre crans au-dessus de ma suggestion, sans ancrage factuel trouvé de ma main : trace d'une divergence enregistrée, non d'un accord.
 
 ## 7. La liste finale vraisemblable (re-déduite de l'arbitrage @F) · [{{Fiabilité·s}} = « sur du +3 », cliché du 6 décembre 2026, en perdition de fiabilité au gré de l'avancement du temps]
 
 **Cette vue n'est pas un objet, c'est un cliché daté** : la table @F perpectivée par le nœud « qui sera réellement candidat » (axiome de perpectivation, 7 déc 2026). Tout nœud tiré la re-perpectivé, chaque entrée en ce qui la concerne : retrait attendu de Tondelier le 13 déc · QPC Le Pen le 16 déc · primaire droite-centre fin janvier. Seuls les ré-arbitrages de ta main la rafraîchissent ; le quantum ci-dessus est le tien, lié au 6 décembre.
 
-**Fiabilité irréductiblement positive à absolue (@F ≥ +2, arbitré)** : Mélenchon · Arthaud · Glucksmann · Lassalle.
+**Fiabilité irréductiblement positive à absolue (@F ≥ (+ 2), arbitré)** : Mélenchon · Arthaud · Glucksmann · Lassalle.
 
-**Zéro avec présupposé positif (@F +1)** : Philippe · Le Pen (contingence cassation, repli Bardella) · Zemmour · Dupont-Aignan · Lisnard · de Villepin · Polony · Branco.
+**Zéro avec présupposé positif (@F (+ 1))** : Philippe · Le Pen (contingence cassation, repli Bardella) · Zemmour · Dupont-Aignan · Lisnard · de Villepin · Polony · Branco.
 
 **Indicibilité paritaire, paradoxe quantique (@F 0)** : Roussel · Retailleau (ce dernier officiellement candidat dans S2 seulement, la primaire ayant échoué, ou s'il la gagne).
 
-**Zéro avec présupposé négatif (@F −1), candidatures d'appoint selon les scénarios et les parrainages** : Riner (s'il déclare) · Attal (si S2) · Cazeneuve · Asselineau · Batho · Kazib.
+**Zéro avec présupposé négatif (@F (− 1)), candidatures d'appoint selon les scénarios et les parrainages** : Riner (s'il déclare) · Attal (si S2) · Cazeneuve · Asselineau · Batho · Kazib.
 
-**Liste pronostiquée, scénario central (S1)** : les quatre du socle + les huit de l'étage +1 + Roussel = **13 candidats** (fourchette **10-17** : borne basse, Le Pen bloquée sans substitution à temps et échecs de Polony, de Villepin ou Branco aux parrainages ; borne haute, S2 avec Retailleau et Attal en course, plus passage des zéros avec présupposé négatif).
+**Liste pronostiquée, scénario central (S1)** : les quatre du socle + les huit de l'étage (+ 1) + Roussel = **13 candidats** (fourchette **10-17** : borne basse, Le Pen bloquée sans substitution à temps et échecs de Polony, de Villepin ou Branco aux parrainages ; borne haute, S2 avec Retailleau et Attal en course, plus passage des zéros avec présupposé négatif).
 
 **Attendues absentes** : Tondelier (retrait attendu le 13 déc) · Ruffin (retrait du 21 nov) · Bardella (retrait du 24 juin, sauf scénario de blocage Le Pen) · Hollande, Knafo (non candidates).
 
-**Écarts assumés avec ma version antérieure** : Bertrand sort de la liste centrale (ton −2 contre mon +2 : signal mince) ; Lassalle, de Villepin, Polony et Branco y entrent (tes +2 et +1 : appareil, promesses chiffrées, effort documenté) ; l'effectif central passe de 12 à 13 et la fourchette s'élargit de 9-15 à 10-17.
+**Écarts assumés avec ma version antérieure** : Bertrand sort de la liste centrale (ton (− 2) contre mon (+ 2) : signal mince) ; Lassalle, de Villepin, Polony et Branco y entrent (tes (+ 2) et (+ 1) : appareil, promesses chiffrées, effort documenté) ; l'effectif central passe de 12 à 13 et la fourchette s'élargit de 9-15 à 10-17.
 
 ## 8. Défis à tes contraintes initiales (passe adverse)
 
