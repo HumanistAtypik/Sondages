@@ -297,7 +297,7 @@ Le périmètre couvre **toutes les mesures d'intentions de vote testant l'offre 
 ## 11. Questions ouvertes (à surveiller après le 6 décembre 2026)
 
 1. **QPC du 16 décembre 2026** : la Cour de cassation dit-elle quelque chose avant le 26 mars 2027 (liste du CC) ? Le calendrier des deux institutions se recouvre-t-il ?
-2. **Consultation ÉELV (10-13 déc)** : le retrait de Tondelier est-il formel le 13, et avec quelles conditions de programme pour la coalition Mélenchon ?
+2. **Consultation ÉELV (10-13 déc)** : le retrait de Tondelier est-il formel le 13, et avec quelles conditions de programme pour la coalition Mélenchon ? Au retrait formel : son entrée passe à (− 4), opération minimale, aucune re-déduction globale (son arbitrage du 8 décembre).
 3. **La primaire droite-centre tient-elle** (annonce « fin janvier » de Barnier) ? Qui de Lisnard, Retailleau ou Attal en sort, et les vaincus se retirent-ils réellement ?
 4. **Riner déclare-t-il** ? Ses 4 % de médiane suffisent-ils à convaincre 500 élus sans appareil ?
 5. **Recalibrage** : après le scrutin, la pondération (demi-vie 14 j, non calibrée France) sera ré-étalonnée sur les résultats, conformément à la méthode éprouvée sur le Brésil.
