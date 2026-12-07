@@ -94,7 +94,9 @@ Comptes réels, premier tour 2022 : 48 747 876 inscrits, 35 923 707 votants, 543
 
 Première passe modélisée (interpolation linéaire entre ancres, zéroième jeton avant la fouille scientifique) : médiane du premier tour 2022 ≈ 13h26m16s, 17 566 474ᵉ suffrage exprimé franchi ; médiane du second tour ≈ 13h18m06s, 16 028 663ᵉ. Les deux tours convergent vers 13h20 : premier signe de robustesse entre tours. Hypothèse transparente : les votes blancs et nuls arrivent uniformément sur la journée, donc médiane des arrivées et médiane des suffrages exprimés coïncident.
 
-Débits modélisés par bloc, en gens réels par seconde (base : 48 747 876 inscrits) : premier tour : 8h-12h ≈ 863 ; 12h-17h ≈ 1070, le bloc le plus dense ; 17h-19h ≈ 588. Second tour : ≈ 894 ; ≈ 997 ; ≈ 593.
+Débits modélisés par bloc, en gens réels par seconde (bases : 48 747 876 inscrits au premier tour, 48 752 339 au second tour, chiffres officiels du scrutin) : premier tour : 8h-12h ≈ 863 ; 12h-17h ≈ 1070, le bloc le plus dense ; 17h-19h ≈ 588. Second tour : ≈ 894 ; ≈ 997 ; ≈ 593.
+
+Re-vérification du 8 décembre 2026, sa commande : « montre courbe du nb par seconde le plus fiablement estimé possible ». Les six paliers et les deux médianes se reproduisent au calcul près, à une condition que la ligne ci-dessus n’écrivait pas : les inscrits propres à chaque tour. Premier tour : 48 747 876 inscrits, 35 923 707 votants (73,69 %). Second tour : 48 752 339 inscrits, 35 096 478 votants (71,99 %), 32 057 325 exprimés (Conseil constitutionnel, proclamation du 27 avril 2022 ; archives officielles du ministère de l’Intérieur). Appliquer à tort les inscrits du premier tour au second donne un faux palier 17h-19h ≈ 587 au lieu de ≈ 593.
 
 À venir : la fouille scientifique du noyau d’arrivée (bimodal attendu : pic matinal, creux de midi, poussée de fin d’après-midi), corpus de calibration : les pointages midi/17h des onze présidentielles de la Cinquième République (1965 → 2022), littérature sur les courbes d’arrivée aux bureaux, données horaires étrangères.
 
