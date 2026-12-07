@@ -1,0 +1,35 @@
+# Les points de valeur par seconde sur la ligne inter-scrutin
+
+Sa commande du 8 décembre 2026, caractère pour caractère : « chq sec entre la fermeture bur vote de l'élection d'avant (même tour) et celle qui vient est un point de valeur·s num pondéré par une foule de criteres agrégés. qui sont forcément donc des paradigmes. l'un d'entre eux est la proximité à la seconde médiane de vote estimée du jour du scrutin prévu. un autre est le tantieme unitaire réel de l'effectif sondé : combien chq sec porte elle de reponses de sondés ? cela pese sur elle comme un autre coeff ponderateur distinct aussi. puis normalise in-fine tous les ponderateurs sur une echelle comparable avant agregation. mais chq ponderé sera soi-même métapondéré à son tour, parfois avec multiples mitigations intermédiaires ! ainsi on pourra injecter des dizaines ou centaines de criteres, finement pondéérés et agrégés. pars tjs de la seconde de premiere rep de chq sondage jusqu'à celle de la derniere reponse du même sondage. chq config est 1 sondage. il faudra aussi un jour fouiller la planete entiere pour arbitrer l'enjeu des marges d'erreurs vs methode redressement par quotas... et en faire là encore un pondérateur distinct. etc etc etc » ; et, le même soir : « faudra dorenavant verif chq sondage pour estimer à quelle seconde à réellement rep le premier sondé et à quelle sec le dernier », « et tjs tout moduler selon les distrib par type de j et de sondeur », « c'est le nombre de gens réels et non le % qui n'en est qu'une derivée, qui compte ! », « pense à gh souvent ».
+
+## La ligne de base
+
+Chaque seconde entre la fermeture du bureau de vote de l’élection d’avant (même tour) et celle qui vient est un {Point·s de valeur·s numérique·s}, le paradigme coté (+ 2) de sa main, instancié ici à la seconde près. Conventions d’ouverture et de fermeture : « horodatages-scrutins.md » du présent dossier.
+
+- Premier tour : du 10 avril 2022 à 19:00:00 au 18 avril 2027 à 19:00:00 : 158 457 600 secondes (1 834 jours).
+- Second tour : du 24 avril 2022 à 19:00:00 au 2 mai 2027 à 19:00:00 : 158 457 600 secondes aussi. Les deux lignes sont symétriques.
+
+## Les critères sont des paradigmes
+
+La foule de critères qui pondèrent chaque seconde est faite de {Paradigme·s} du registre de sa main : chaque pondérateur y vit coté, daté, arbitré. Deux nommés d’emblée par sa commande :
+
+1. la proximité à la {Seconde·s médiane·s de vote} estimée du scrutin à venir (définition, ancres attestées et passes modélisées dans « horodatages-scrutins.md ») ;
+2. le {Tantième·s unitaire·s} réel de l’effectif sondé : combien de réponses de sondés chaque seconde porte. Première instantiation (Ipsos bva v4, 12 490 réponses, terrain du 26 novembre au 3 décembre 2026) : débit moyen 0,0181 réponse par seconde ; pic de 14h au premier jour : 7,27 réponses par seconde, environ 400 fois la moyenne ; toujours en gens réels par seconde de terrain.
+
+## Les règles de sa main
+
+- partir toujours de la seconde de première réponse de chaque sondage jusqu’à celle de la dernière réponse du même sondage ; chaque config est un sondage ;
+- tout moduler selon les distributions par type de jour (ouvré, samedi, dimanche) et par sondeur (noyaux et débits dans « modes-de-collecte-2027.md ») ;
+- la grandeur de base est le nombre de gens réels ; le pourcentage n’en est qu’une dérivée.
+
+## Normalisation, métapondération, mitigations
+
+Tous les pondérateurs sont normalisés in fine sur une échelle comparable avant agrégation (candidat proposé au fil, non arbitré : la docimologie 0/8 de sa main). Chaque pondérateur est ensuite soi-même métapondéré, parfois avec multiples mitigations intermédiaires ; dizaines ou centaines de critères injectables.
+
+Adossement à la science établie (sa règle du 5 octobre 2026) : la pondération par récence est la norme de l’agrégation bayésienne des sondages (Jackman 2005 : effets maison et décroissance temporelle ; la ligne par seconde généralise la décroissance à la seconde près) ; la pondération hiérarchique multi-critères normalisée a sa science (procédé analytique hiérarchique de Saaty, 1980) ; et un échantillon par quotas, sans tirage aléatoire, n’a pas de marge d’erreur au sens strict (rapport AAPOR 2013 sur les échantillons non probabilistes).
+
+## Un jour, une fouille
+
+Sa commande : « il faudra aussi un jour fouiller la planete entiere pour arbitrer l'enjeu des marges d'erreurs vs methode redressement par quotas... et en faire là encore un pondérateur distinct » : tâche notée, pas lancée.
+
+Sources datées du 8 décembre 2026 : calculs du fil (interpolations entre ancres officielles, débits en gens réels) ; fichiers du présent dossier (horodatages-scrutins.md, modes-de-collecte-2027.md).

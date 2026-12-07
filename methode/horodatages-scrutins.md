@@ -81,3 +81,21 @@ Les fenêtres réglementaires des appels téléphoniques (charte Syntec, octobre
 La distribution horaire des réponses : chaque plateforme CAWI enregistre l’horodatage de chaque réponse côté serveur (paradata, norme GESIS), donc chaque sondeur possède la sienne et ne la publie pas. La plus grande étude publique (SurveyMonkey, 219 431 répondants, cinq semaines avant l’élection américaine de 2016, rendue à l’AAPOR) atteste : moins de 2 % des réponses par bloc d’heure entre minuit et 6h ; montée dès 7h ; pic à 10h ; creux du déjeuner ; pic plus haut à 14h ; décroissance ensuite ; samedi, pic à 10h puis chute continue ; dimanche, montée lente vers le soir ; composition démographique et partisane quasi identique d’une heure à l’autre ; seul grand diviseur, l’appareil (l’ordinateur aux heures de bureau, le mobile dans la soirée).
 
 Le détail par sondeur, les courbes dérivées et les débits par seconde vivent dans « modes-de-collecte-2027.md » du présent dossier.
+
+## La distribution des suffrages sur la journée du vote (ajouté le 8 décembre 2026, sa commande : « suffrages exprimés distribués (apres recherches scientifiques) sur la journée du vote et idem que pour realisation des sondages sauf que là on remplace reponses par suffrages. »)
+
+La {Seconde·s médiane·s de vote} est la seconde de la journée du scrutin où le cumul des suffrages exprimés franchit la moitié du total du jour. Machinerie jumelle de celle des terrains de sondage : mêmes trois états (attesté, dérivé, modélisé), même granularité constante par bloc d’heure, jamais inventée en dessous ; réponses remplacées par suffrages. La ligne du scrutin va de 08:00:00 à 19:00:00 : 39 600 secondes, toujours un dimanche.
+
+Règle de sa main (8 décembre 2026, caractère pour caractère) : « c'est le nombre de gens réels et non le % qui n'en est qu'une derivée, qui compte ! » Les grandeurs de base sont les gens réels ; les pourcentages n’en sont que des affichages dérivés.
+
+Ancres attestées (pointages officiels à midi et à 17h, ministère de l’Intérieur, vérifiés le 8 décembre 2026) : premier tour 2022, 25,48 % à midi et 65,00 % à 17h ; second tour 2022, 26,41 % à midi et 63,23 % à 17h.
+
+Comptes réels, premier tour 2022 : 48 747 876 inscrits, 35 923 707 votants, 543 609 votes blancs, 247 151 votes nuls, 35 132 947 suffrages exprimés (ministère de l’Intérieur). Second tour 2022 : 18 768 639 voix à Emmanuel Macron et 13 288 686 à Marine Le Pen, soit 32 057 325 suffrages exprimés (Conseil constitutionnel, proclamation du 27 avril 2022).
+
+Première passe modélisée (interpolation linéaire entre ancres, zéroième jeton avant la fouille scientifique) : médiane du premier tour 2022 ≈ 13h26m16s, 17 566 474ᵉ suffrage exprimé franchi ; médiane du second tour ≈ 13h18m06s, 16 028 663ᵉ. Les deux tours convergent vers 13h20 : premier signe de robustesse entre tours. Hypothèse transparente : les votes blancs et nuls arrivent uniformément sur la journée, donc médiane des arrivées et médiane des suffrages exprimés coïncident.
+
+Débits modélisés par bloc, en gens réels par seconde (base : 48 747 876 inscrits) : premier tour : 8h-12h ≈ 863 ; 12h-17h ≈ 1070, le bloc le plus dense ; 17h-19h ≈ 588. Second tour : ≈ 894 ; ≈ 997 ; ≈ 593.
+
+À venir : la fouille scientifique du noyau d’arrivée (bimodal attendu : pic matinal, creux de midi, poussée de fin d’après-midi), corpus de calibration : les pointages midi/17h des onze présidentielles de la Cinquième République (1965 → 2022), littérature sur les courbes d’arrivée aux bureaux, données horaires étrangères.
+
+Sources du 8 décembre 2026 : franceinfo (pointages et comptes du premier tour) ; TF1 Info, 20 Minutes, RMC (pointages du second tour) ; Conseil constitutionnel (comptes définitifs du second tour) ; ministère de l’Intérieur. L’architecture d’agrégation de ces grandeurs vit dans « points-de-valeur-inter-scrutin.md » du présent dossier.
