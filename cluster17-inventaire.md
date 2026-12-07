@@ -4,13 +4,13 @@ Sa commande du 8 décembre 2026, caractère pour caractère : « commence par ch
 
 ## 1. La série présidentielle (le cœur du fil)
 
-Corpus ligne à ligne gravé le 8 décembre 2026 : pronostic-2027/sondages-bruts/cluster17-presidentielle-depuis-2022.csv, 541 points de données (259 relevés à la main depuis les notices et PDF, 282 issus du jeu Sondax) ; chaque ligne : une candidature dans une configuration d’un sondage.
+Corpus ligne à ligne gravé le 8 décembre 2026 : pronostic-2027/sondages-bruts/cluster17-presidentielle-depuis-2022.csv, 545 points de données sur 13 sondages (263 relevés à la main depuis les notices, PDF et articles, 282 issus du jeu Sondax) ; chaque ligne : une candidature dans une configuration d’un sondage.
 
 ### 2022, inter-tour et après le scrutin
 
 - **17-18 avril 2022**, notice 9599 (Commission des sondages, PDF indexé) : intentions au 1er tour rejoué et question du 2d tour Macron/Le Pen ; client de l’époque : Marianne (partenaire exclusif janvier-2022), à confirmer à la notice ; scores relevés le 8 déc : 2d tour rejoué brut 41,0/36,5/22,5, redressé 39,4/34,3/26,3 (Macron/Le Pen/ABN) ; duel brut 52,9/47,1, redressé 53,5/46,5 ; 1er tour rejoué : question posée (ABN brut 22,4) mais table par candidat non publiée dans la notice.
 - **4-6 novembre 2022**, autopublié (article du 9 nov 2022) : rejeu du 1er tour, n 2 151 ; Macron 30 %, Le Pen 2e, Mélenchon 3e, 2d tour plus serré qu’en avril ; duel chiffré 51,5/48,5 ; notice technique non localisée en texte ouvert (lacune déclarée).
-- Contexte antérieur au 10 avril (hors périmètre de sa commande) : baromètres S5 à S16-3 du 1er tour, février-avril 2022, dernière vague les 6-8 avril, n 3 097 ; un autre rejeu C17 analysé par Regards.fr (oct 2023 : LPN 29,5, Macron 24,5, JLM 17,5), hors des 12 comptés, à son arbitrage d’ajout.
+- Contexte antérieur au 10 avril (hors périmètre de sa commande) : baromètres S5 à S16-3 du 1er tour, février-avril 2022, dernière vague les 6-8 avril, n 3 097 ; un autre rejeu C17 pour Le Point, même offre qu’en avril 2022 (article du 25 octobre 2023 : LPN 29,5, Macron 24,5, JLM 17,5, Pécresse 3,5 ; Zemmour non chiffré), ajouté au corpus sur son arbitrage du 8 décembre 2026 ; Regards.fr l’avait relevé ; notice technique et échantillon non localisés en texte ouvert.
 
 ### 2027 : 10 vagues
 
@@ -70,6 +70,6 @@ Baromètres des personnalités Le Point (mensuel, notices 10181, 10203, 10228, 1
 
 ## État de complétude, 8 décembre 2026
 
-Le registre de la Commission des sondages ne publie en ligne qu’une fenêtre glissante (janvier-décembre 2026 au 8 déc) ; les années 2022-2025 sont reconstituées via cluster17.com, les PDF de notices indexés et Wikipédia, avec thèmes dédiés du registre (« 2022 - 2° tour présidentielle », « 2024 - Européennes ») restant à dérouler pour l’exhaustivité notice par notice. Lacunes déclarées : table par candidat du 1er tour rejoué de la notice 9599 (question posée, non publiée), notice technique du rejeu de novembre 2022, 4 personnalités non chiffrées du baromètre du rejet de décembre 2026, vague européenne de février 2024, autres vagues hypothétiques de législatives anticipées, clients des baromètres législatives 2022.
+Le registre de la Commission des sondages ne publie en ligne qu’une fenêtre glissante (janvier-décembre 2026 au 8 déc) ; les années 2022-2025 sont reconstituées via cluster17.com, les PDF de notices indexés et Wikipédia, avec thèmes dédiés du registre (« 2022 - 2° tour présidentielle », « 2024 - Européennes ») restant à dérouler pour l’exhaustivité notice par notice. Lacunes déclarées : table par candidat du 1er tour rejoué de la notice 9599 (question posée, non publiée), notice technique du rejeu de novembre 2022, notice technique et échantillon du rejeu d’octobre 2023, 4 personnalités non chiffrées du baromètre du rejet de décembre 2026, vague européenne de février 2024, autres vagues hypothétiques de législatives anticipées, clients des baromètres législatives 2022.
 
 Sources ouvertes le 8 décembre 2026 : commission-des-sondages.fr (registre et notices), cluster17.com (nos sondages, municipaux publiés, PDF de notices), sondages2027.fr (fiche Cluster17), fr.wikipedia.org (liste de sondages 2022, article Cluster17), politpro.eu (fiche Cluster17), x.com/Cluster_17 (vagues européennes 2024).
