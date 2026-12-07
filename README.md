@@ -20,6 +20,8 @@ Pronostiquer des scrutins (en cours : la présidentielle française de 2027) ave
 | methode/docimologie-F.md | L’échelle @F : calibration, quantas, clauses, règles arbitrées, carte de biais de l’agent |
 | methode/methode-pronostic.md | La méthode de pronostic (MOE effective, pondération, repli, passes adverses) |
 | methode/protocole-revue-un-a-un.md | La revue un-à-un en protocole généralisé (version retravaillée, en arbitrage) |
+| methode/paradigmes.md | Le registre des {Paradigme·s} : notation canonique, fiabilités @F de chaque unité (copie détat du 8 décembre 2026) |
+| methode/horodatages-scrutins.md | Les {Horodatage·s de scrutin·s} : ouverture, fermeture, validation définitive juridique ; les treize scrutins de la Cinquième |
 | questions-a-creuser.md | Questions ouvertes et sine die |
 
 ## Règles de vie (arbitrées par @HumanistAtypik, 6-7 décembre 2026)
