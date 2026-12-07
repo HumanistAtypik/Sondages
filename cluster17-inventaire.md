@@ -4,7 +4,7 @@ Sa commande du 8 décembre 2026, caractère pour caractère : « commence par ch
 
 ## 1. La série présidentielle (le cœur du fil)
 
-Corpus ligne à ligne gravé le 8 décembre 2026 : pronostic-2027/sondages-bruts/cluster17-presidentielle-depuis-2022.csv, 545 points de données sur 13 sondages (263 relevés à la main depuis les notices, PDF et articles, 282 issus du jeu Sondax) ; chaque ligne : une candidature dans une configuration d’un sondage.
+Corpus ligne à ligne gravé le 8 décembre 2026 : pronostic-2027/sondages-bruts/cluster17-presidentielle-depuis-2022.csv, 545 points de données sur 13 sondages (263 relevés à la main depuis les notices, PDF et articles, 282 issus du jeu Sondax) ; chaque ligne : une candidature dans une configuration d’un sondage. Effectifs utiles consolidés le 8 décembre 2026 par fouille des notices (10246, 10251, 10325, 10339, 10368, 10404) : 329 lignes sur 545 en portent un ; restent vides faute de publication par question : 10228 et les baromètres du rejet (vagues 1, 2, 3), plus les rejeus sans notice localisée (novembre 2022, octobre 2023).
 
 ### 2022, inter-tour et après le scrutin
 
@@ -70,6 +70,6 @@ Baromètres des personnalités Le Point (mensuel, notices 10181, 10203, 10228, 1
 
 ## État de complétude, 8 décembre 2026
 
-Le registre de la Commission des sondages ne publie en ligne qu’une fenêtre glissante (janvier-décembre 2026 au 8 déc) ; les années 2022-2025 sont reconstituées via cluster17.com, les PDF de notices indexés et Wikipédia, avec thèmes dédiés du registre (« 2022 - 2° tour présidentielle », « 2024 - Européennes ») restant à dérouler pour l’exhaustivité notice par notice. Lacunes déclarées : table par candidat du 1er tour rejoué de la notice 9599 (question posée, non publiée), notice technique du rejeu de novembre 2022, notice technique et échantillon du rejeu d’octobre 2023, 4 personnalités non chiffrées du baromètre du rejet de décembre 2026, vague européenne de février 2024, autres vagues hypothétiques de législatives anticipées, clients des baromètres législatives 2022.
+Le registre de la Commission des sondages ne publie en ligne qu’une fenêtre glissante (janvier-décembre 2026 au 8 déc) ; les années 2022-2025 sont reconstituées via cluster17.com, les PDF de notices indexés et Wikipédia, avec thèmes dédiés du registre (« 2022 - 2° tour présidentielle », « 2024 - Européennes ») restant à dérouler pour l’exhaustivité notice par notice. Lacunes déclarées : table par candidat du 1er tour rejoué de la notice 9599 (question posée, non publiée), notice technique du rejeu de novembre 2022, notice technique et échantillon du rejeu d’octobre 2023, 4 personnalités non chiffrées du baromètre du rejet de décembre 2026, vague européenne de février 2024, autres vagues hypothétiques de législatives anticipées, clients des baromètres législatives 2022, effectifs utiles non publiés par question du baromètre des personnalités 10228 et des trois baromètres du rejet.
 
 Sources ouvertes le 8 décembre 2026 : commission-des-sondages.fr (registre et notices), cluster17.com (nos sondages, municipaux publiés, PDF de notices), sondages2027.fr (fiche Cluster17), fr.wikipedia.org (liste de sondages 2022, article Cluster17), politpro.eu (fiche Cluster17), x.com/Cluster_17 (vagues européennes 2024).
