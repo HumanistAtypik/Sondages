@@ -2,7 +2,7 @@
 
 Sa commande (8 décembre 2026, caractère pour caractère) : « trouve dates de toutes les elections pres fr. distingue {Seconde·s d'horodatage·s d'ouverture·s de bureau·x de vote·s} de idem ...de fermeture·s de validation·s definitive·s juridique·s de resultat·s. fiabilise à l'extrême !secoue tous tes outils et connecteurs et toutes les sources » ; périmètre arbitré de sa main : « que 5e rep » (la Cinquième République seule). Enquête rendue le 8 décembre 2026, sources croisées ci-dessous.
 
-## Les trois {Paradigme·s}, à f2 chacun
+## Les trois {Paradigme·s}, à (+ 2) chacun
 
 - {Seconde·s d'horodatage·s d'ouverture·s de bureau·x de vote·s}, sa forme
 - {Seconde·s d'horodatage·s de fermeture·s de bureau·x de vote·s}, son « idem ... de fermeture·s », déplié
