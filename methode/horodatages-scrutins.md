@@ -70,11 +70,11 @@ Fiabilisation : France Politique affiche « 21 avril 2017 » pour le premier tou
 Affichage « jour j mois année à hh:mm:ss » et enregistrement ISO 8601 (RFC 3339, offset obligatoire), heures légales de Paris, selon la règle horodate gravée au fil.
 
 
-## Le régime horaire des réalisations de sondages et des collectes de réponses de sondés (ajouté le 8 décembre 2026, sa commande : « recherches massivement les horaires de sondages de tous les sondeurs »)
+## Le régime horaire des {Réalisation·s de sondage·s} et des {Collecte·s de réponse·s de sondage·s} (ajouté le 8 décembre 2026, sa commande : « recherches massivement les horaires de sondages de tous les sondeurs »)
 
-Le régime légal : la notice déposée à la commission des sondages (loi du 19 juillet 1977) impose la période de réalisation, et toute la filière la publie au jour, jamais à l’heure. Aucun sondeur français ne publie l’heure de début ou de fin de collecte d’un sondage électoral : la précision attestée de la réalisation est partout le jour, toutes méthodes confondues.
+Le régime légal : la notice déposée à la commission des sondages (loi du 19 juillet 1977) impose la période de {Réalisation·s de sondage·s}, et toute la filière la publie au jour, jamais à l’heure. Aucun sondeur français ne publie l’heure de début ou de fin de {Collecte·s de réponse·s de sondage·s} d’un sondage électoral : la précision attestée de la {Réalisation·s de sondage·s} est partout le jour, toutes méthodes confondues.
 
-Le corpus 2027 est intégralement en ligne auto-administré (CAWI), questionnaire ouvert 24 heures sur 24 pendant sa fenêtre : l’étendue dérivée d’une réalisation de n jours vaut n × 86 400 secondes pleines, nuit comprise. Aucun sondage du corpus n’est borné par les fenêtres téléphoniques.
+Le corpus 2027 est intégralement en ligne auto-administré (CAWI), questionnaire ouvert 24 heures sur 24 pendant sa fenêtre : l’étendue dérivée d’une {Réalisation·s de sondage·s} de n jours vaut n × 86 400 secondes pleines, nuit comprise. Aucun sondage du corpus n’est borné par les fenêtres téléphoniques.
 
 Les fenêtres réglementaires des appels téléphoniques (charte Syntec, octobre 2022), borne pour tout futur sondage CATI : en semaine, aucun appel avant 9h00 ni après 21h00, fenêtre de 43 200 secondes ; le samedi, avant 9h30 ni après 18h00, 30 600 secondes (études d’audience jusqu’à 20h30, 39 600) ; le dimanche et les jours fériés, appels seulement pour les sondages électoraux et assimilés, jamais avant 10h00 ni après 17h00 hors soirées électorales, 25 200 secondes ; jamais plus de trois appels par jour et par numéro.
 
@@ -84,7 +84,7 @@ Le détail par sondeur, les courbes dérivées et les débits par seconde vivent
 
 ## La distribution des suffrages sur la journée du vote (ajouté le 8 décembre 2026, sa commande : « suffrages exprimés distribués (apres recherches scientifiques) sur la journée du vote et idem que pour realisation des sondages sauf que là on remplace reponses par suffrages. »)
 
-La {Seconde·s médiane·s de vote} est la seconde de la journée du scrutin où le cumul des suffrages exprimés franchit la moitié du total du jour. Machinerie jumelle de celle des réalisations de sondages : mêmes trois états (attesté, dérivé, modélisé), même granularité constante par bloc d’heure, jamais inventée en dessous ; réponses remplacées par suffrages. La ligne du scrutin va de 08:00:00 à 19:00:00 : 39 600 secondes, toujours un dimanche.
+La {Seconde·s médiane·s de vote} est la seconde de la journée du scrutin où le cumul des suffrages exprimés franchit la moitié du total du jour. Machinerie jumelle de celle des {Réalisation·s de sondage·s} : mêmes trois états (attesté, dérivé, modélisé), même granularité constante par bloc d’heure, jamais inventée en dessous ; réponses remplacées par suffrages. La ligne du scrutin va de 08:00:00 à 19:00:00 : 39 600 secondes, toujours un dimanche.
 
 Règle de sa main (8 décembre 2026, caractère pour caractère) : « c'est le nombre de gens réels et non le % qui n'en est qu'une derivée, qui compte ! » Les grandeurs de base sont les gens réels ; les pourcentages n’en sont que des affichages dérivés.
 
@@ -98,6 +98,6 @@ Débits modélisés par bloc, en gens réels par seconde (base : 48 747 876 insc
 
 À venir : la fouille scientifique du noyau d’arrivée (bimodal attendu : pic matinal, creux de midi, poussée de fin d’après-midi), corpus de calibration : les pointages midi/17h des onze présidentielles de la Cinquième République (1965 → 2022), littérature sur les courbes d’arrivée aux bureaux, données horaires étrangères.
 
-Le refus de l’écrasement (sa clarification du 8 décembre 2026, caractère pour caractère : « on garde la seconde médiane uniquement lorqu'on a besoin forcément d'un point de valeur·s unique, mais sinon on systématise le refus de cet ecrasement au profit du même systeme de ponderation distribuée par seconde selon nb suffrage exprimé que pour les reponses des sondages ») : la médiane n’est qu’une forme comprimée, gardée uniquement quand un {Point·s de valeur·s numérique·s} unique est forcément nécessaire ; l’objet premier est la distribution entière, chaque seconde portant son nombre réel de suffrages, comme chaque seconde de collecte porte ses réponses de sondés.
+Le refus de l’écrasement (sa clarification du 8 décembre 2026, caractère pour caractère : « on garde la seconde médiane uniquement lorqu'on a besoin forcément d'un point de valeur·s unique, mais sinon on systématise le refus de cet ecrasement au profit du même systeme de ponderation distribuée par seconde selon nb suffrage exprimé que pour les reponses des sondages ») : la médiane n’est qu’une forme comprimée, gardée uniquement quand un {Point·s de valeur·s numérique·s} unique est forcément nécessaire ; l’objet premier est la distribution entière, chaque seconde portant son nombre réel de suffrages, comme chaque seconde de {Collecte·s de réponse·s de sondage·s} porte ses réponses.
 
 Sources du 8 décembre 2026 : franceinfo (pointages et comptes du premier tour) ; TF1 Info, 20 Minutes, RMC (pointages du second tour) ; Conseil constitutionnel (comptes définitifs du second tour) ; ministère de l’Intérieur. L’architecture d’agrégation de ces grandeurs vit dans « points-de-valeur-inter-scrutin.md » du présent dossier.

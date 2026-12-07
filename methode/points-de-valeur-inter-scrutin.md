@@ -14,7 +14,7 @@ Chaque seconde entre la fermeture du bureau de vote de l’élection d’avant (
 La foule de critères qui pondèrent chaque seconde est faite de {Paradigme·s} du registre de sa main : chaque pondérateur y vit coté, daté, arbitré. Deux nommés d’emblée par sa commande :
 
 1. la pondération distribuée des suffrages exprimés par seconde de la journée du vote : chaque seconde porte son nombre réel de gens, jamais écrasée en un point unique ; la {Seconde·s médiane·s de vote} n’est gardée que lorsqu’un {Point·s de valeur·s numérique·s} unique est forcément nécessaire, écrasement assumé mais refusé par défaut (définition, ancres attestées et passes modélisées dans « horodatages-scrutins.md ») ;
-2. le {Tantième·s unitaire·s} réel de l’effectif sondé : combien de réponses de sondés chaque seconde porte. Première instantiation (Ipsos bva v4, 12 490 réponses, réalisation du 26 novembre au 3 décembre 2026) : débit moyen 0,0181 réponse par seconde ; pic de 14h au premier jour : 7,27 réponses par seconde, environ 400 fois la moyenne ; toujours en gens réels par seconde de collecte.
+2. le {Tantième·s unitaire·s} réel de l’effectif sondé : combien de réponses de sondés chaque seconde porte. Première instantiation (Ipsos bva v4, 12 490 réponses, {Réalisation·s de sondage·s} du 26 novembre au 3 décembre 2026) : débit moyen 0,0181 réponse par seconde ; pic de 14h au premier jour : 7,27 réponses par seconde, environ 400 fois la moyenne ; toujours en gens réels par seconde de {Collecte·s de réponse·s de sondage·s}.
 
 ## Les règles de sa main
 
