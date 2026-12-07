@@ -28,7 +28,7 @@ Horodatage de fermeture attendu 2027 : dimanche 18 avril 2027 à 19:00:00 (2027-
 
 Article 58 de la Constitution : le Conseil constitutionnel veille à la régularité de l’élection du Président de la République et proclame les résultats ; sa décision est la validation définitive juridique. Calendrier type :
 
-- Premier tour : proclamation le mercredi suivant le scrutin (2022 : dimanche 10 avril, proclamation le mercredi 13 avril ; 2017 : dimanche 23 avril, proclamation au plus tard le mercredi 26 avril à 20:00:00).
+- Premier tour : proclamation le mercredi suivant le scrutin (2022 : dimanche 10 avril (et la veille samedi 9 dans les territoires américains), proclamation le mercredi 13 avril, décisions n° 2022-195 PDR (résultats du premier tour) et n° 2022-196 PDR (liste des candidats admis au second tour) ; 2017 : dimanche 23 avril, proclamation au plus tard le mercredi 26 avril à 20:00:00).
 - Élection : proclamation dans la semaine suivant le second tour (2022 : décision n° 2022-197 PDR du 27 avril 2022 ; 1974 : décision n° 74-32 PDR du 24 mai 1974).
 - Publication au Journal officiel le lendemain ; prise de fonctions au plus tard à l’échéance du mandat (2022 : au plus tard le 13 mai 2022).
 
