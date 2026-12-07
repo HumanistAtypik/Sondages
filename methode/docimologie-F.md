@@ -45,6 +45,8 @@ Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » 
 
 **Le droit de développement, ses mots intacts (dictés dans la nuit du 7 au 8 décembre 2026, corrigeant ma suggestion falsificatrice de son fragment inachevé « t'as le droit de » ; caractères, espacements et orthographe de sa main)** : « tu as le droit de developper 0 4 en  0 8 si - 4 0 sont assimilés sans etre tus : {{(- 4) <> 0}  1  2  3  4  5  6  7  8 sur 8} ». Le droit, sous son énoncé seul qui fait foi : développer 0 à 4 en 0 à 8 m’est autorisé de sa main dès lors que (− 4) et 0, assimilés, ne sont pas tus ; sa notation porte l’assimilation à l’origine même de l’axe développé, jamais tue ; les positions 1 à 8 s’y écrivent nues, « sur 8 ». La faute consignée : j’avais complété son fragment inachevé d’un contenu de ma main ; récit au journal.
 
+**La calibration en probabilités, f/1 en parallèle de f/8, ses mots intacts (même nuit, arbitrant le sort de la calibration)** : « c’est possible en f/1 en parallèle de f/8, mais convertie selon f/8. et non l’inverse ». La calibration est donc possible, vivant en parallèle de l’axe développé ; toute conversion se fait selon f/8, et non l’inverse. Ma lecture, exposée à son veto, jamais gravée comme sienne : f/1 = la fiabilité sur 1, probabilités de 0 à 1 ; f/8 = la fiabilité sur 8, l’axe développé, sa notation « 8 sur 8 » ; l’équivalence k → k+4 en serait l’instrument de conversion. La calibration vit dans le dépôt gh (pronostic-2027/candidats-2027.md).
+
 ## Règles d’émission
 
 - **Quanta nus** : les suggestions et arbitrages s’échangent en quanta nus (« (− 3) », « (+ 1) »), jamais accompagnés de gloses ; les gloses viennent de lui seul, directement ou par symétrie validée.
