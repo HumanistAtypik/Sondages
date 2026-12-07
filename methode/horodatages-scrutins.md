@@ -68,3 +68,16 @@ Fiabilisation : France Politique affiche « 21 avril 2017 » pour le premier tou
 - Sa bibliothèque « Sondages » du fil : confirme « prévue les 18 avril et 2 mai 2027 »
 
 Affichage « jour j mois année à hh:mm:ss » et enregistrement ISO 8601 (RFC 3339, offset obligatoire), heures légales de Paris, selon la règle horodate gravée au fil.
+
+
+## Le régime horaire des terrains de sondage (ajouté le 8 décembre 2026, sa commande : « recherches massivement les horaires de sondages de tous les sondeurs »)
+
+Le régime légal : la notice déposée à la commission des sondages (loi du 19 juillet 1977) impose la période de réalisation, et toute la filière la publie au jour, jamais à l’heure. Aucun sondeur français ne publie l’heure de début ou de fin de collecte d’un sondage électoral : la précision attestée du terrain est partout le jour, toutes méthodes confondues.
+
+Le corpus 2027 est intégralement en ligne auto-administré (CAWI), questionnaire ouvert 24 heures sur 24 pendant sa fenêtre : l’étendue dérivée d’un terrain de n jours vaut n × 86 400 secondes pleines, nuit comprise. Aucun sondage du corpus n’est borné par les fenêtres téléphoniques.
+
+Les fenêtres réglementaires des appels téléphoniques (charte Syntec, octobre 2022), borne pour tout futur sondage CATI : en semaine, aucun appel avant 9h00 ni après 21h00, fenêtre de 43 200 secondes ; le samedi, avant 9h30 ni après 18h00, 30 600 secondes (études d’audience jusqu’à 20h30, 39 600) ; le dimanche et les jours fériés, appels seulement pour les sondages électoraux et assimilés, jamais avant 10h00 ni après 17h00 hors soirées électorales, 25 200 secondes ; jamais plus de trois appels par jour et par numéro.
+
+La distribution horaire des réponses : chaque plateforme CAWI enregistre l’horodatage de chaque réponse côté serveur (paradata, norme GESIS), donc chaque sondeur possède la sienne et ne la publie pas. La plus grande étude publique (SurveyMonkey, 219 431 répondants, cinq semaines avant l’élection américaine de 2016, rendue à l’AAPOR) atteste : moins de 2 % des réponses par bloc d’heure entre minuit et 6h ; montée dès 7h ; pic à 10h ; creux du déjeuner ; pic plus haut à 14h ; décroissance ensuite ; samedi, pic à 10h puis chute continue ; dimanche, montée lente vers le soir ; composition démographique et partisane quasi identique d’une heure à l’autre ; seul grand diviseur, l’appareil (l’ordinateur aux heures de bureau, le mobile dans la soirée).
+
+Le détail par sondeur, les courbes dérivées et les débits par seconde vivent dans « modes-de-collecte-2027.md » du présent dossier.
