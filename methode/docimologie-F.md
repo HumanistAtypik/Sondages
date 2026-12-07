@@ -30,7 +30,7 @@ Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » 
 - **Méta-désaisie** : le lâcher a lieu au niveau méta : il porte sur l’activation de l’axe, jamais sur son être.
 - **Focale** : la désaisie vise ce versant seul, rien d’autre.
 - **Externe** : l’opération vient du dehors de l’axe, sans le modifier de l’intérieur.
-- **Onto-inaltérante** : l’être de l’axe demeure inaltéré : @F reste @F, ses neuf quantas intacts, sa clause d’autorisation entre (− 4) et (+ 1) entière ; ses mots du même jour : « laisse le − 4 intact dans les deux cas ».
+- **Onto-inaltérante** : l’être de l’axe demeure inaltéré : @F reste @F, ses neuf quantas intacts, sa clause d’autorisation entre (− 4) et (+ 1) entière ; ses mots du même jour : « laisse le (− 4) intact dans les deux cas ».
 - **Pôle potentialisé** : le pôle extrême du versant non actualisé, laissé intact en potentialité, jamais renuméroté ; pour @F : (− 4).
 - **« <> », le lien de potentialisation** : relie le pôle potentialisé à l’ex-pôle médian actualisé ; il porte l’assimilation perspective du versant non activé, perspectivement contenu au pôle d’origine de l’axe développé ; pour @F : « (− 4)<>0 », assimilation perspective de − 4 jusqu’à 0.
 - **Ex-pôle médian antipôlarisément actualisé** : le pôle quantique médian cesse d’être médian ; il s’actualise en pôle, antipôlarisément : antipôle du pôle potentialisé, origine de l’axe développé ; pour @F : 0.
@@ -55,7 +55,7 @@ Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » 
 - **Symétrie obligatoire** : dès qu’un quantum est sémiotisé par lui, son miroir se déduit par symétrie ((− 1) = miroir exact de (+ 1)).
 - **Clause d’auto-autorisation** : l’agent ne s’auto-émet qu’entre (− 4) et (+ 1) ; au-delà de (+ 1), l’estimation requiert l’autorisation du nomothète. La méta-évaluation est plafonnée à (+ 1).
 - **Sémiotisation avant chiffrage** : le sens d’abord, le chiffre ensuite.
-- **Citations, reformattables sauf si elles portent sur la notation** (« sauf si une citation porte sur ça, même les citations peut être reformatées (signe_chiffre) », son arbitrage du 8 décembre 2026 ; coquille de dictation corrigée : « etres » en « être ») : ses citations peuvent être reformattées en (signe, espace, chiffre), sauf celles qui portent sur la notation même, lesquelles demeurent intactes, caractère pour caractère ; ses branches verbatim et les lignes historiques de la perte des signes demeurent intacts : l’histoire datée ne se reformate pas.
+- **Citations, reformattables sauf si elles portent sur la forme erronée elle-même** (« sauf si une citation porte sur ça, même les citations peut être reformatées (signe_chiffre) », son arbitrage du 8 décembre 2026 ; coquille de dictation corrigée : « etres » en « être » ; sa précision du même jour : « mais non "sur la forme erronée elle-même", donc ajuste aussi » ; l’exception vise la forme, jamais la valeur) : ses citations peuvent être reformattées en (signe, espace, chiffre), sauf celles qui portent sur la forme erronée elle-même, lesquelles demeurent intactes, caractère pour caractère ; ses branches verbatim et les lignes historiques de la perte des signes demeurent intacts : l’histoire datée ne se reformate pas. « laisse le (− 4) intact dans les deux cas » y est reformatté (il porte sur la valeur, non sur la forme).
 
 ## Datation-dérive (instruction d’@HumanistAtypik, 6-7 décembre 2026)
 
