@@ -2,19 +2,46 @@
 
 Gravée le 7 décembre 2026 à partir des arbitrages d’@HumanistAtypik (présidentielle 2027). L’axe de fiabilité de sa docimologie triternaire, de −4 à +4.
 
-## Les neuf quantas (calibration en probabilités, arbitrée)
+## Les neuf quantas
 
-| @F | Sens | Calibration |
-|---|---|---|
-| +4 | fiabilité absolue (arrondi assumé) | ≥ 0,97 |
-| +3 | fiabilité positive forte | ≈ 0,85-0,97 |
-| +2 | fiabilité irréductiblement positive | ≈ 0,6-0,85 |
-| +1 | zéro avec présupposé positif | ≈ 0,5-0,6 |
-| 0 | indicibilité paritaire | indécidable |
-| −1 | zéro avec présupposé négatif | ≈ 0,4-0,5 |
-| −2 | quantum d’infiabilité le plus fortement relatif restant distinctement hors du pôle de doute central | ≈ 0,15-0,4 |
-| −3 | infiabilité vraisemblable | ≈ 0,02-0,15 |
-| −4 | infiabilité absolue (arrondi assumé) | < 0,02 |
+| @F | Sens |
+|---|---|
+| +4 | fiabilité absolue (arrondi assumé) |
+| +3 | fiabilité positive forte |
+| +2 | fiabilité irréductiblement positive |
+| +1 | zéro avec présupposé positif |
+| 0 | indicibilité paritaire |
+| −1 | zéro avec présupposé négatif |
+| −2 | quantum d’infiabilité le plus fortement relatif restant distinctement hors du pôle de doute central |
+| −3 | infiabilité vraisemblable |
+| −4 | infiabilité absolue (arrondi assumé) |
+
+La colonne « calibration en probabilités » qui figurait ici était dérivée de l’agent, source introuvable dans le système ; signalée par lui le 7 décembre 2026 (« à titre exceptionnel, tu as raison »), retirée le même jour, en cohérence avec son retrait du canevas ; l’expression probabiliste d’@F procède désormais du développement de versant unique ci-dessous, et le recalibrage @F → p (Brier) n’advient qu’après le scrutin (question sine die n°2, questions-a-creuser.md).
+
+## Le développement de versant unique d’un axe quanto-sémiotique (posé par @HumanistAtypik le 7 décembre 2026, systematisé partout sur sa commande du même jour)
+
+Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » homophone en « même », espacements des signes moins normalisés) : « tu vas même systematiser partout en détaillant bien l’idée que tout axe quanto-sémiotique dont l’on actualise uniquement l’un des deux versants à partir de son pôle quantique médian est à formuler avec "pôle potentialisé<>ex-pôle médian antipôlarisément actualisé >< antépôle extrême du versant déjà actuel impotentialisé", soit par exemple @F qui deviendrait 0 à 8 par méta-désaisie focale externe, onto-inaltérante, de l’activation de son versant d’infiabilité se traduisant par une assimilation perspective de −4 jusqu’à 0 se notant "(−4)<>0" »
+
+**Le principe** : tout axe quanto-sémiotique dont on actualise uniquement l’un des deux versants, à partir de son pôle quantique médian, se formule avec trois termes reliés par deux liens asymétriques : **« pôle potentialisé<>ex-pôle médian antipôlarisément actualisé >< antépôle extrême du versant déjà actuel impotentialisé »**.
+
+**Le détaillement, terme à terme** (décompositions morphologiques de ses morphèmes à lui ; à toute divergence, son énoncé seul fait foi) :
+
+- **Actualiser un seul versant, à partir du pôle quantique médian** : l’opération part du médian, jamais des deux bouts ; elle n’active qu’un versant ; l’autre n’est ni détruit, ni renuméroté, ni re-sémiotisé.
+- **Méta-désaisie** : le lâcher a lieu au niveau méta : il porte sur l’activation de l’axe, jamais sur son être.
+- **Focale** : la désaisie vise ce versant seul, rien d’autre.
+- **Externe** : l’opération vient du dehors de l’axe, sans le modifier de l’intérieur.
+- **Onto-inaltérante** : l’être de l’axe demeure inaltéré : @F reste @F, ses neuf quantas intacts, sa clause d’autorisation entre −4 et +1 entière ; ses mots du même jour : « laisse le −4 intact dans les deux cas ».
+- **Pôle potentialisé** : le pôle extrême du versant non actualisé, laissé intact en potentialité, jamais renuméroté ; pour @F : −4.
+- **« <> », le lien de potentialisation** : relie le pôle potentialisé à l’ex-pôle médian actualisé ; il porte l’assimilation perspective du versant non activé, perspectivement contenu au pôle d’origine de l’axe développé ; pour @F : « (−4)<>0 », assimilation perspective de −4 jusqu’à 0.
+- **Ex-pôle médian antipôlarisément actualisé** : le pôle quantique médian cesse d’être médian ; il s’actualise en pôle, antipôlarisément : antipôle du pôle potentialisé, origine de l’axe développé ; pour @F : 0.
+- **« >< », le lien de développement** : relie l’ex-pôle médian actualisé à l’antépôle impotentialisé ; il porte le développement du versant activé en axe tout entier ; pour @F : de 0 vers 8.
+- **Antépôle extrême du versant déjà actuel impotentialisé** : l’extrême du versant activé (déjà actuel par l’opération même), expulsé de la potentialité dans l’actuel, posé comme pôle structurel de l’axe développé ; l’absoluité du pôle demeure inatteignable mais inniable, le fondement l’énonce (« 0/8 et 8/8 ») ; pour @F : +4, antépôle de l’axe 0 à 8.
+
+**L’exemple canonique, @F** : @F (−4 à +4) devient 0 à 8 par méta-désaisie focale externe, onto-inaltérante, de l’activation de son versant d’infiabilité : le versant d’infiabilité n’est plus activé, il demeure intact en potentialité, assimilé perspectivement de −4 jusqu’à 0, noté « (−4)<>0 » ; le versant de fiabilité se développe seul, de son pôle quantique médian jusqu’à son extrême, en l’axe 0 à 8 : « c’est juste le versant 0-4 qui se développe en 0-8 », ses mots du même jour.
+
+**Pends de sa main seule** : la correspondance fine des quantas intermédiaires du versant développé (positions de +1, +2, +3 sur l’axe 0 à 8) ; la sémiotisation des positions de l’axe développé non couvertes par ses sémiotisations ; la sémiotisation « indicibilité paritaire » du quanta 0 dans la table ci-dessus, à ré-arbitrer.
+
+**Renvois** : sujet local « Ma docimologie triternaire » (fondement, occurrences mutuelles) ; canevas du pronostic (section 3) ; sujet « Méthodologie d’évaluation des sondeurs » (Pronostic France 2027) ; enseignements (21) et (73) du sujet « Règles de rédaction de mes Apprentissages » ; questions-a-creuser.md (recalibrage Brier, sine die).
 
 ## Règles d’émission
 
@@ -44,6 +71,6 @@ Gravée le 7 décembre 2026 à partir des arbitrages d’@HumanistAtypik (prési
 
 La revue un à un des 44 a révélé les tendances systématiques de l’agent : sur-crédit de la marque institutionnelle, sous-crédit de l’appareil militant (Branco : lui +1, moi −3 ; Lassalle : lui +2, moi −1 ; Polony : lui +1, moi −3 ; de Villepin : lui +1, moi −2) ; et en miroir (Glucksmann : lui +2, moi +4 ; Roussel : lui 0, moi +3 ; Bertrand : lui −2, moi +2). Ses mots : « Partout mais comme indice de bonne réflexion, non comme néo-biais surrajouté aux conséquences imprévues. c’est une très bonne pratique et un signal de bonne tendance à systémico-permanento-variabiliser ».
 
-- Statut : indice de bonne réflexion, signal de bonne tendance, à systémico-permanento-variabiliser — jamais un néo-biais surrajouté aux conséquences imprévues.
+- Statut : indice de bonne réflexion, signal de bonne tendance, à systémico-permanento-variabiliser ; jamais un néo-biais surrajouté aux conséquences imprévues.
 - Interdit dérivé : aucune correction mécanique opposée (sur-créditer l’appareil militant par réflexe serait commettre le biais miroir, faute nouvelle).
 - Usage : relecture à la passe adverse de chaque revue ; toute application judicieuse se demande à l’arbitre.
