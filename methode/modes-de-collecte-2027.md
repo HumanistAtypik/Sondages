@@ -16,7 +16,7 @@ Aucun sondage du corpus 2027 n’est mené par téléphone ni en face-à-face. C
 | Elabe (BFMTV) | panel en ligne | quotas | accent sur le redressement post-collecte | mer 26 - ven 28 août 2026 | 1 501 |
 | Odoxa | Internet | quotas région par région | non publié | jeu 24 sept - mer 7 octobre 2026 | 12 005 |
 | Verian (Figaro Magazine) | en ligne sur panel | sexe, âge, profession de référence, région | non publié | dim 30 nov - mar 2 décembre 2025 | 1 000 |
-| YouGov (L’Internaute) | panel propriétaire, échantillonnage actif | sélection des panélistes | pondération post-terrain | lun 5 - jeu 8 octobre 2026 | non attesté |
+| YouGov (L’Internaute) | panel propriétaire, échantillonnage actif | sélection des panélistes | pondération post-collecte | lun 5 - jeu 8 octobre 2026 | non attesté |
 
 Le mode n’explique aucun écart inter-sondeurs : tous CAWI, les divergences naissent de trois leviers attestés : le panel, les quotas, le redressement. Ce sont eux, avec la question posée, les vraies sources des {Biais·s de marché} du corpus.
 
@@ -58,6 +58,8 @@ Granularité : la valeur par seconde est constante par bloc d’une heure (part 
 
 ## Ce qui reste enfermé, et le filon ouvert
 
-Chaque sondeur détient la distribution horaire exacte de chacun de ses terrains (paradata serveur, norme GESIS) et ne la publie pas ; la notice légale ne l’exige pas. Le dataverse du CDSP (data.sciencespo.fr) publie en accès libre toutes les vagues des enquêtes électorales françaises (ENEF 2017, 2019, 2022, 2024) et les jeux ELIPSS (258 variables, 1 614 répondants, fichier texte de 800 Ko) : si une date ou un horodatage de complétion y vit, la première distribution horaire française en données ouvertes en sortira. Le dépôt refuse la lecture automatique de mes outils ; sa main peut télécharger le fichier et le verser au fil.
+Chaque sondeur détient la distribution horaire exacte de chacune de ses collectes de réponses de sondés (paradata serveur, norme GESIS) et ne la publie pas ; la notice légale ne l’exige pas. Le dataverse du CDSP (data.sciencespo.fr) publie en accès libre toutes les vagues des enquêtes électorales françaises (ENEF 2017, 2019, 2022, 2024) et les jeux ELIPSS (258 variables, 1 614 répondants, fichier texte de 800 Ko) : si une date ou un horodatage de complétion y vit, la première distribution horaire française en données ouvertes en sortira. Le dépôt refuse la lecture automatique de mes outils ; sa main peut télécharger le fichier et le verser au fil.
 
 Sources ouvertes le 8 décembre 2026 : rapports Toluna Harris v11 (tolunacorporate.com), Cluster17-Politico (cluster17.com), Ipsos bva v3 (ipsos.com), Odoxa (odoxa.fr), OpinionWay-CNEWS (opinion-way.com), Verian (veriangroup.com), Ifop (metasondages.fr), YouGov (yougov.com), charte Syntec (syntec-conseil.fr), guide paradata GESIS (gesis.org), étude horaire SurveyMonkey (surveymonkey.com), notices de la commission des sondages (commission-des-sondages.fr), inventaire PresiTracker (presitracker2027.fr), dataverse CDSP (data.sciencespo.fr), FAQ ELIPSS (elipss.fr).
+
+Sa commande du 8 décembre 2026, caractère pour caractère : « systematise realisation·s de sondage·s et collecte·s de réponse·s de sondage·s et purge "terrain". il n'y a pas de terre » : le mot « terrain » est purgé du présent dossier, il n’y a pas de terre ; les grandeurs systématisées sont la réalisation de sondage (sa fenêtre, sa méthode) et la collecte des réponses de sondés (ce qui la remplit, seconde par seconde).
