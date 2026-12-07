@@ -31,7 +31,7 @@ Pronostiquer la **liste finale vraisemblable des candidats officialisés** pour 
 - **Dates de terrain > dates de publication** : chaque série est datée de la fin du terrain.
 - **Repli bayésien par tour** et **passes adverses obligatoires** (chercher activement ce qui falsifie le pronostic avant de le publier).
 - **Publication en fourchette** + **h(n) par borne** + hypothèses structurantes déclarées + exclusions étiquetées.
-- **Docimologie triternaire** : sémiotisation avant chiffrage ; l'échelle @F (−4 à +4) est calibrée en probabilités : +4 ≥ 0,97 ; +3 ≈ 0,85-0,97 ; +2 ≈ 0,6-0,85 ; +1 ≈ 0,5-0,6 ; 0 indécidable ; −1 ≈ 0,4-0,5 ; −2 ≈ 0,15-0,4 ; −3 ≈ 0,02-0,15 ; −4 < 0,02.
+- **Docimologie triternaire** : sémiotisation avant chiffrage ; l'échelle @F (−4 à +4) reste nue, ses quantas jamais glosés ; sa re-formulation arbitrée le 7 décembre 2026 (dictée vocale, coquilles corrigées) : « laisse le −4 intact dans les deux cas. c'est juste le versant 0-4 qui se développe en 0-8 » ; la calibration en probabilités qui figurait ici était dérivée de ma main, source introuvable dans le système, retirée sur son arbitrage ; l'opération, systematisée le même jour de sa main : tout axe quanto-sémiotique dont on actualise uniquement l'un des deux versants à partir de son pôle quantique médian se formule « pôle potentialisé<>ex-pôle médian antipôlarisément actualisé >< antépôle extrême du versant déjà actuel impotentialisé » ; @F devient 0 à 8 par méta-désaisie focale externe, onto-inaltérante, de l'activation de son versant d'infiabilité, assimilation perspective de −4 jusqu'à 0 se notant « (−4)<>0 » (ses mots intacts, gravés au sujet « Ma docimologie triternaire », occurrences mutuelles ; la correspondance fine des quantas intermédiaires pend de sa main).
 - **Données** : 61 sondages du 27 février au 3 décembre 2026 (Sondax, data.gouv.fr ; 9 instituts ; n de 788 à 13 060), 34 fenêtres de médianes bimensuelles du 27 mars 2025 au 19 novembre 2026 (Swipe Your President, data.gouv.fr), 17 médianes glissantes 45 jours (fenêtre du 17/10 au 30/11/2026), plus la veille de La Loupe politique (marchés prédictifs : Le Pen 44,9 %, Lisnard 21,9 % de chances).
 
 **Évaluation PISTE (Légifrance, Judilibre)** : route vérifiée mais **pertinence faible en l'état**, donc non mobilisée pour ce pronostic : l'arrêt d'appel Le Pen du 7 juillet 2026 est déjà couvert par la presse et les sources ouvertes avec convergence forte (AFP) ; la Cour de cassation n'a pas encore statué (QPC examinées le 16 décembre 2026, engagement de statuer « au plus tard début avril 2027 ») : rien de décision-relevant de plus dans le fonds JURI ; le Code électoral reste inatteignable sur la route actuelle. Aucun rappel de régénération requis, la route n'a pas été consommée.
@@ -77,7 +77,7 @@ Pronostiquer la **liste finale vraisemblable des candidats officialisés** pour 
 - **Vainqueur de la primaire (si S1)** : Lisnard h ≈ 0,45 (momentum : 2,5 % le 10 septembre → 9 % le 19 novembre en médiane ; 16 % Harris le 3 déc ; marchés prédictifs ~22 %) · Retailleau h ≈ 0,30 · Attal h ≈ 0,25 (effondrement : 18 → 6,3 %).
 - **Le Pen bloquée avant l'officialisation** (cassation défavorable et CC infrangible) : h ≈ 0,25-0,30 → substitution **Bardella** (le RN ne reste pas sans candidat : h ≈ 0,9).
 - **Borne basse du pronostic (10 candidats)** : S1 + Le Pen bloquée sans substitution à temps + échecs aux parrainages de deux ou trois des entrants arbitrés à +1 (de Villepin, Polony, Branco).
-- **Borne haute (17 candidats)** : S2 + Le Pen passe + Retailleau et Attal en course + passage des « plutôt-non » (Riner s'il déclare, Cazeneuve, Asselineau, Batho, Kazib).
+- **Borne haute (17 candidats)** : S2 + Le Pen passe + Retailleau et Attal en course + passage des zéros avec présupposé négatif (Riner s'il déclare, Cazeneuve, Asselineau, Batho, Kazib).
 - **Effectif central** : 13, h ≈ 0,5 (toutes configurations confondues), cohérent avec l'arbitrage @F de la section 7.
 
 ## 6. Tableau classé @F (pronostic d'officialisation, arbitré un à un · 44 entrées = 42-43 déclarées + 2 pressenties)
@@ -123,17 +123,19 @@ Chaque @F a été **suggéré après recherche ciblée et sémiotisation**, mét
 
 **Note de défi méthodologique** : les @F +4 et −4 sont des arrondis assumés (aucune probabilité n'atteint strictement 1 ou 0 avant l'événement) ; la clause d'auto-autorisation plafonne ma méta-évaluation à +1 : seul ton arbitrage peut dire plus. Le quantum +1 de Branco est consigné tel quel, quatre crans au-dessus de ma suggestion, sans ancrage factuel trouvé de ma main : trace d'une divergence enregistrée, non d'un accord.
 
-## 7. La liste finale vraisemblable (re-déduite de l'arbitrage @F)
+## 7. La liste finale vraisemblable (re-déduite de l'arbitrage @F) · [{{Fiabilité·s}} = « sur du +3 », cliché du 6 décembre 2026, en perdition de fiabilité au gré de l'avancement du temps]
 
-**Socle quasi certain (@F ≥ +2, arbitré)** : Mélenchon · Arthaud · Glucksmann · Lassalle.
+**Cette vue n'est pas un objet, c'est un cliché daté** : la table @F perpectivée par le nœud « qui sera réellement candidat » (axiome de perpectivation, 7 déc 2026). Tout nœud tiré la re-perpectivé, chaque entrée en ce qui la concerne : retrait attendu de Tondelier le 13 déc · QPC Le Pen le 16 déc · primaire droite-centre fin janvier. Seuls les ré-arbitrages de ta main la rafraîchissent ; le quantum ci-dessus est le tien, lié au 6 décembre.
 
-**Étage plutôt-oui (@F +1)** : Philippe · Le Pen (contingence cassation, repli Bardella) · Zemmour · Dupont-Aignan · Lisnard · de Villepin · Polony · Branco.
+**Fiabilité irréductiblement positive à absolue (@F ≥ +2, arbitré)** : Mélenchon · Arthaud · Glucksmann · Lassalle.
 
-**Indicibilité paritaire (@F 0)** : Roussel · Retailleau (ce dernier officiellement candidat dans S2 seulement, la primaire ayant échoué, ou s'il la gagne).
+**Zéro avec présupposé positif (@F +1)** : Philippe · Le Pen (contingence cassation, repli Bardella) · Zemmour · Dupont-Aignan · Lisnard · de Villepin · Polony · Branco.
 
-**Plutôt-non (@F −1), candidatures d'appoint selon les scénarios et les parrainages** : Riner (s'il déclare) · Attal (si S2) · Cazeneuve · Asselineau · Batho · Kazib.
+**Indicibilité paritaire, paradoxe quantique (@F 0)** : Roussel · Retailleau (ce dernier officiellement candidat dans S2 seulement, la primaire ayant échoué, ou s'il la gagne).
 
-**Liste pronostiquée, scénario central (S1)** : les quatre du socle + les huit de l'étage +1 + Roussel = **13 candidats** (fourchette **10-17** : borne basse, Le Pen bloquée sans substitution à temps et échecs de Polony, de Villepin ou Branco aux parrainages ; borne haute, S2 avec Retailleau et Attal en course, plus passage des « plutôt-non »).
+**Zéro avec présupposé négatif (@F −1), candidatures d'appoint selon les scénarios et les parrainages** : Riner (s'il déclare) · Attal (si S2) · Cazeneuve · Asselineau · Batho · Kazib.
+
+**Liste pronostiquée, scénario central (S1)** : les quatre du socle + les huit de l'étage +1 + Roussel = **13 candidats** (fourchette **10-17** : borne basse, Le Pen bloquée sans substitution à temps et échecs de Polony, de Villepin ou Branco aux parrainages ; borne haute, S2 avec Retailleau et Attal en course, plus passage des zéros avec présupposé négatif).
 
 **Attendues absentes** : Tondelier (retrait attendu le 13 déc) · Ruffin (retrait du 21 nov) · Bardella (retrait du 24 juin, sauf scénario de blocage Le Pen) · Hollande, Knafo (non candidates).
 

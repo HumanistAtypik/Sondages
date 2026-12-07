@@ -10,7 +10,7 @@ Gravée le 7 décembre 2026 à partir des arbitrages d’@HumanistAtypik (prési
 | +3 | fiabilité positive forte |
 | +2 | fiabilité irréductiblement positive |
 | +1 | zéro avec présupposé positif |
-| 0 | indicibilité paritaire |
+| 0 | indicibilité paritaire, paradoxe quantique |
 | −1 | zéro avec présupposé négatif |
 | −2 | quantum d’infiabilité le plus fortement relatif restant distinctement hors du pôle de doute central |
 | −3 | infiabilité vraisemblable |
@@ -39,7 +39,7 @@ Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » 
 
 **L’exemple canonique, @F** : @F (−4 à +4) devient 0 à 8 par méta-désaisie focale externe, onto-inaltérante, de l’activation de son versant d’infiabilité : le versant d’infiabilité n’est plus activé, il demeure intact en potentialité, assimilé perspectivement de −4 jusqu’à 0, noté « (−4)<>0 » ; le versant de fiabilité se développe seul, de son pôle quantique médian jusqu’à son extrême, en l’axe 0 à 8 : « c’est juste le versant 0-4 qui se développe en 0-8 », ses mots du même jour.
 
-**Pends de sa main seule** : la correspondance fine des quantas intermédiaires du versant développé (positions de +1, +2, +3 sur l’axe 0 à 8) ; la sémiotisation des positions de l’axe développé non couvertes par ses sémiotisations ; la sémiotisation « indicibilité paritaire » du quanta 0 dans la table ci-dessus, à ré-arbitrer.
+**Arbitrages du même jour, ses réponses au QCM** : la correspondance fine des quantas intermédiaires du versant développé : ×2 (+1→2, +2→4, +3→6), les positions impaires 1, 3, 5, 7 n’étant jamais omises de l’axe développé (elles demeurent des positions intermédiaires, leur sémiotisation pendant de sa main seule) ; le quanta 0 : indicibilité paritaire, paradoxe quantique, partout (« 2 + "paradoxe quantique" partout », sa réponse), posé dans la table ci-dessus ; l’ancienne sémiotisation « impossible de trancher » cède la place dans les lignes opératoires.
 
 **Renvois** : sujet local « Ma docimologie triternaire » (fondement, occurrences mutuelles) ; canevas du pronostic (section 3) ; sujet « Méthodologie d’évaluation des sondeurs » (Pronostic France 2027) ; enseignements (21) et (73) du sujet « Règles de rédaction de mes Apprentissages » ; questions-a-creuser.md (recalibrage Brier, sine die).
 
