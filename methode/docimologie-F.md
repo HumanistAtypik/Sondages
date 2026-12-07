@@ -47,6 +47,8 @@ Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » 
 
 **La calibration en probabilités, f/1 en parallèle de f/8, ses mots intacts (même nuit, arbitrant le sort de la calibration)** : « c’est possible en f/1 en parallèle de f/8, mais convertie selon f/8. et non l’inverse ». La calibration est donc possible, vivant en parallèle de l’axe développé ; toute conversion se fait selon f/8, et non l’inverse. Ma lecture, exposée à son veto, jamais gravée comme sienne : f/1 = la fiabilité sur 1, probabilités de 0 à 1 ; f/8 = la fiabilité sur 8, l’axe développé, sa notation « 8 sur 8 » ; l’équivalence k → k+4 en serait l’instrument de conversion. La calibration vit dans le dépôt gh (pronostic-2027/candidats-2027.md).
 
+**Ratification et complément, ses mots intacts (même nuit)** : « oui, c’est juste car 0 est déjà proba negative asolue que je te permets d’assimiler - 4 - 3 - 2 - 1 0 et développer 0 à 8. et 0 8 ou 0 1 sont parallélisables tant que 1 hérite de 8 et non l’inverse ». Ma lecture est ratifiée juste ; le 0 est déjà probabilité négative absolue ; l’assimilation permise couvre la séquence (− 4) (− 3) (− 2) (− 1) 0 ; les échelles 0 à 8 et 0 à 1 sont parallélisables à condition que 1 hérite de 8, jamais l’inverse.
+
 ## Règles d’émission
 
 - **Quanta nus** : les suggestions et arbitrages s’échangent en quanta nus (« (− 3) », « (+ 1) »), jamais accompagnés de gloses ; les gloses viennent de lui seul, directement ou par symétrie validée.
