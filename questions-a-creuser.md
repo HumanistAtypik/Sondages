@@ -6,6 +6,8 @@
 2. **Armer la notation Brier des états datés** (candidate n°7 : tout indice pronostique se cote lui-même, ou ne se revendique pas scientifique). Mécanique à quatre mains définie le 7 décembre 2026 : sa main tranche le réel, ma main calcule les scores (chaque commit du dépôt = un état daté scorable), recalibrage @F → p après le scrutin. Reste à trancher le moment d’armement. Ses mots : « note parmi les questions à creuser un jour, sine die ».
 3. **Marchés prédictifs** (La Loupe : Le Pen 44,9 %, Lisnard 21,9 % de chances) : exploitation en série de veille à côté des sondages, ou en point de comparaison concurrent de notre pronostic. Noté sine die le 7 décembre 2026.
 4. **Réévaluation de l’artefact étendard** : le téléo-objet du fil est porté aujourd'hui par les deux (le canevas et ce dépôt) ; réévaluer un jour cette question. Ses mots : « note de reeval cette question dans les sine die ».
+5. **L’@F de chaque coprésence par paires de candidats** (premier tour seul, pour l’instant) : évaluer aussi la fiabilité de chaque paire de candidatures coprésentes, puis agréger in fine les @F individuels avec la moyenne des @F de chaque candidature au sein des duels, d’une manière judicieuse à phosphorer. Ses mots du 8 décembre 2026, caractère pour caractère : « tu remarqueras et note ra de bien penser dans les tâches sine die à eval aussi la f de chq coprésence par paires de candidats. on ne parle pour l'instant que du premier tour bien sûr, hein ! puis on agregera infine les f indiv avec la moyenne des f de chq cand audits duels, d'une maniere judicieuse à phosphorer alors. »
+
 
 ## Ouvertes, datées (6 décembre 2026)
 
