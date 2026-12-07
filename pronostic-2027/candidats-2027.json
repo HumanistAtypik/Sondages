@@ -1,10 +1,10 @@
 {
   "meta": {
     "titre": "Table @F des candidatures à la présidentielle 2027",
-    "echelle": "@F de −4 à +4 (docimologie triternaire d’@HumanistAtypik)",
+    "echelle": "@F de (− 4) à (+ 4) (docimologie triternaire d’@HumanistAtypik)",
     "date_arbitrage": "2026-12-06",
-    "fiabilite_ensemble": "+3 au jour de l’arbitrage, en perdition de fiabilité au fil du temps (instruction de datation-dérive)",
-    "erreur_bornee": "±1 point par entrée",
+    "fiabilite_ensemble": "(+ 3) au jour de l’arbitrage, en perdition de fiabilité au fil du temps (instruction de datation-dérive)",
+    "erreur_bornee": "(± 1) point par entrée",
     "revue": "un à un, arbitrée par le nomothète en quanta nus ; sous-groupes SG-α/β/γ/δ+ε arbitrés par dérogation en son nom",
     "sources": [
       "Sondax (data.gouv.fr)",
@@ -20,9 +20,9 @@
       "candidat": "Jean-Luc Mélenchon",
       "parti_ou_mouvement": "LFI·ÉELV",
       "statut": "déclaré le 3 mai 2026",
-      "F_arbitre": "+4",
-      "F_suggestion": "+4",
-      "meta": "+1",
+      "F_arbitre": "(+ 4)",
+      "F_suggestion": "(+ 4)",
+      "meta": "(+ 1)",
       "note": "fait social accompli ; accord LFI-ÉELV du 30 nov ; 17-17,5 %"
     },
     {
@@ -30,9 +30,9 @@
       "candidat": "Nathalie Arthaud",
       "parti_ou_mouvement": "LO",
       "statut": "déclarée le 8 déc 2025",
-      "F_arbitre": "+3",
-      "F_suggestion": "+3",
-      "meta": "+1",
+      "F_arbitre": "(+ 3)",
+      "F_suggestion": "(+ 3)",
+      "meta": "(+ 1)",
       "note": "ligne trotskyste présente depuis 1974 ; 576 parrainages en 2022"
     },
     {
@@ -40,9 +40,9 @@
       "candidat": "Raphaël Glucksmann",
       "parti_ou_mouvement": "PP·PS·GRS",
       "statut": "investi le 11 oct 2026 (66,17 %)",
-      "F_arbitre": "+2",
-      "F_suggestion": "+4",
-      "meta": "+1",
+      "F_arbitre": "(+ 2)",
+      "F_suggestion": "(+ 4)",
+      "meta": "(+ 1)",
       "note": "primaire Choisir 2027 ; investiture de trois partis du NFP"
     },
     {
@@ -50,9 +50,9 @@
       "candidat": "Jean Lassalle",
       "parti_ou_mouvement": "Résistons !",
       "statut": "pressenti",
-      "F_arbitre": "+2",
-      "F_suggestion": "-1",
-      "meta": "-1",
+      "F_arbitre": "(+ 2)",
+      "F_suggestion": "(− 1)",
+      "meta": "(− 1)",
       "note": "2017 ✓ 2022 ✓ ; cagnotte du 10 juil 2026 ; ~250 parrainages revendiqués"
     },
     {
@@ -60,9 +60,9 @@
       "candidat": "Édouard Philippe",
       "parti_ou_mouvement": "Horizons",
       "statut": "déclaré depuis sept 2024",
-      "F_arbitre": "+1",
-      "F_suggestion": "+3",
-      "meta": "+1",
+      "F_arbitre": "(+ 1)",
+      "F_suggestion": "(+ 3)",
+      "meta": "(+ 1)",
       "note": "réseau d’élus dense ; effondrement sondagier sans effet sur l’officialisation"
     },
     {
@@ -70,9 +70,9 @@
       "candidat": "Marine Le Pen",
       "parti_ou_mouvement": "RN",
       "statut": "candidate",
-      "F_arbitre": "+1",
-      "F_suggestion": "+2",
-      "meta": "+1",
+      "F_arbitre": "(+ 1)",
+      "F_suggestion": "(+ 2)",
+      "meta": "(+ 1)",
       "note": "éligible en l’état ; contingence cassation h ≈ 0,25-0,30 ; repli Bardella"
     },
     {
@@ -80,8 +80,8 @@
       "candidat": "Éric Zemmour",
       "parti_ou_mouvement": "Reconquête",
       "statut": "officialisé le 17 sept 2026",
-      "F_arbitre": "+1",
-      "F_suggestion": "+2",
+      "F_arbitre": "(+ 1)",
+      "F_suggestion": "(+ 2)",
       "meta": "0",
       "note": "2022 ✓ (742 parrainages) ; réseau affaibli"
     },
@@ -90,8 +90,8 @@
       "candidat": "Nicolas Dupont-Aignan",
       "parti_ou_mouvement": "DLF",
       "statut": "déclaré",
-      "F_arbitre": "+1",
-      "F_suggestion": "+2",
+      "F_arbitre": "(+ 1)",
+      "F_suggestion": "(+ 2)",
       "meta": "0",
       "note": "2017 ✓ 2022 ✓ (600 parrainages)"
     },
@@ -100,8 +100,8 @@
       "candidat": "David Lisnard",
       "parti_ou_mouvement": "Nouvelle Énergie",
       "statut": "déclaré le 31 mars 2026",
-      "F_arbitre": "+1",
-      "F_suggestion": "+2",
+      "F_arbitre": "(+ 1)",
+      "F_suggestion": "(+ 2)",
       "meta": "0",
       "note": "flambée 2,5 → 16 % ; conditionné à la primaire (P ≈ 0,63)"
     },
@@ -110,9 +110,9 @@
       "candidat": "Dominique de Villepin",
       "parti_ou_mouvement": "La France humaniste",
       "statut": "déclaré le 20 nov 2026",
-      "F_arbitre": "+1",
-      "F_suggestion": "-2",
-      "meta": "-1",
+      "F_arbitre": "(+ 1)",
+      "F_suggestion": "(− 2)",
+      "meta": "(− 1)",
       "note": "~300 promesses ; 78 000 adhérents revendiqués ; échec des parrainages 2012"
     },
     {
@@ -120,9 +120,9 @@
       "candidat": "Natacha Polony",
       "parti_ou_mouvement": "conservatrice",
       "statut": "déclarée le 14 oct 2026",
-      "F_arbitre": "+1",
-      "F_suggestion": "-3",
-      "meta": "-1",
+      "F_arbitre": "(+ 1)",
+      "F_suggestion": "(− 3)",
+      "meta": "(− 1)",
       "note": "174 → ~250 → ~300 promesses ; soutien Chevènement"
     },
     {
@@ -130,8 +130,8 @@
       "candidat": "Juan Branco",
       "parti_ou_mouvement": "Les Ruches",
       "statut": "déclaré le 19 déc 2025",
-      "F_arbitre": "+1",
-      "F_suggestion": "-3",
+      "F_arbitre": "(+ 1)",
+      "F_suggestion": "(− 3)",
       "meta": "0",
       "note": "134 cellules ; kit de parrainages ; jamais testé en sondage"
     },
@@ -141,8 +141,8 @@
       "parti_ou_mouvement": "PCF",
       "statut": "désigné le 6 sept 2026",
       "F_arbitre": "0",
-      "F_suggestion": "+3",
-      "meta": "+1",
+      "F_suggestion": "(+ 3)",
+      "meta": "(+ 1)",
       "note": "réseau communiste éprouvé (2022 ✓) ; indicibilité paritaire arbitrée"
     },
     {
@@ -151,7 +151,7 @@
       "parti_ou_mouvement": "LR",
       "statut": "désigné le 19 avril 2026",
       "F_arbitre": "0",
-      "F_suggestion": "+1",
+      "F_suggestion": "(+ 1)",
       "meta": "0",
       "note": "machine LR ; en primaire commune (P ≈ 0,53)"
     },
@@ -160,7 +160,7 @@
       "candidat": "Teddy Riner",
       "parti_ou_mouvement": "pressenti",
       "statut": "non déclaré",
-      "F_arbitre": "-1",
+      "F_arbitre": "(− 1)",
       "F_suggestion": "0",
       "meta": "0",
       "note": "réseau politique nul ; 4 % en médiane 45 j"
@@ -170,8 +170,8 @@
       "candidat": "Gabriel Attal",
       "parti_ou_mouvement": "Renaissance",
       "statut": "en primaire",
-      "F_arbitre": "-1",
-      "F_suggestion": "-1",
+      "F_arbitre": "(− 1)",
+      "F_suggestion": "(− 1)",
       "meta": "0",
       "note": "vainqueur improbable (h ≈ 0,25) ; effondrement 18 → 3-5 %"
     },
@@ -180,9 +180,9 @@
       "candidat": "Bernard Cazeneuve",
       "parti_ou_mouvement": "La Convention",
       "statut": "déclaré",
-      "F_arbitre": "-1",
-      "F_suggestion": "-1",
-      "meta": "-1",
+      "F_arbitre": "(− 1)",
+      "F_suggestion": "(− 1)",
+      "meta": "(− 1)",
       "note": "appareil minuscule ; jamais testé en sondage"
     },
     {
@@ -190,7 +190,7 @@
       "candidat": "François Asselineau",
       "parti_ou_mouvement": "UPR",
       "statut": "déclaré",
-      "F_arbitre": "-1",
+      "F_arbitre": "(− 1)",
       "F_suggestion": "0",
       "meta": "0",
       "note": "2017 ✓ (587) ; 2012 ✗ 2022 ✗ (293/500) ; maires en refroidissement"
@@ -200,9 +200,9 @@
       "candidat": "Delphine Batho",
       "parti_ou_mouvement": "Générations écologie",
       "statut": "déclarée le 25 nov 2025",
-      "F_arbitre": "-1",
-      "F_suggestion": "-2",
-      "meta": "-1",
+      "F_arbitre": "(− 1)",
+      "F_suggestion": "(− 2)",
+      "meta": "(− 1)",
       "note": "investie GE ; « plusieurs dizaines » de signatures"
     },
     {
@@ -210,9 +210,9 @@
       "candidat": "Anasse Kazib",
       "parti_ou_mouvement": "Révolution permanente",
       "statut": "déclaré le 1er juin 2026",
-      "F_arbitre": "-1",
-      "F_suggestion": "-3",
-      "meta": "-1",
+      "F_arbitre": "(− 1)",
+      "F_suggestion": "(− 3)",
+      "meta": "(− 1)",
       "note": "échec 2022 (160/500)"
     },
     {
@@ -220,9 +220,9 @@
       "candidat": "Xavier Bertrand",
       "parti_ou_mouvement": "La France audacieuse",
       "statut": "pressenti",
-      "F_arbitre": "-2",
-      "F_suggestion": "+2",
-      "meta": "-1",
+      "F_arbitre": "(− 2)",
+      "F_suggestion": "(+ 2)",
+      "meta": "(− 1)",
       "note": "président de région ; signal mince"
     },
     {
@@ -230,9 +230,9 @@
       "candidat": "Selma Labib",
       "parti_ou_mouvement": "NPA-R",
       "statut": "déclarée le 17 juin 2026",
-      "F_arbitre": "-2",
-      "F_suggestion": "-2",
-      "meta": "-1",
+      "F_arbitre": "(− 2)",
+      "F_suggestion": "(− 2)",
+      "meta": "(− 1)",
       "note": "NPA fragmenté depuis la scission"
     },
     {
@@ -240,9 +240,9 @@
       "candidat": "Florian Philippot",
       "parti_ou_mouvement": "Les Patriotes",
       "statut": "déclaré le 9 mai 2026",
-      "F_arbitre": "-2",
-      "F_suggestion": "-3",
-      "meta": "-1",
+      "F_arbitre": "(− 2)",
+      "F_suggestion": "(− 3)",
+      "meta": "(− 1)",
       "note": "1 seul parrainage en 2022"
     },
     {
@@ -250,9 +250,9 @@
       "candidat": "Gilles Platret",
       "parti_ou_mouvement": "droite souverainiste",
       "statut": "déclaré le 8 oct 2026",
-      "F_arbitre": "-2",
-      "F_suggestion": "-3",
-      "meta": "-1",
+      "F_arbitre": "(− 2)",
+      "F_suggestion": "(− 3)",
+      "meta": "(− 1)",
       "note": "maire de Chalon-sur-Saône ; aucun décompte publié"
     },
     {
@@ -260,9 +260,9 @@
       "candidat": "Olivier Becht",
       "parti_ou_mouvement": "Agir",
       "statut": "déclaré le 24 sept 2026",
-      "F_arbitre": "-2",
-      "F_suggestion": "-3",
-      "meta": "-1",
+      "F_arbitre": "(− 2)",
+      "F_suggestion": "(− 3)",
+      "meta": "(− 1)",
       "note": "promesses non chiffrées ; tour des sous-préfectures"
     },
     {
@@ -270,9 +270,9 @@
       "candidat": "Mira Markovic",
       "parti_ou_mouvement": "Parti animaliste",
       "statut": "désignée le 2 oct 2026",
-      "F_arbitre": "-2",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 2)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "précédent Thouy 139/500 en 2022"
     },
     {
@@ -280,9 +280,9 @@
       "candidat": "Marine Tondelier",
       "parti_ou_mouvement": "ÉELV",
       "statut": "retrait attendu le 13 déc 2026",
-      "F_arbitre": "-3",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 3)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "accord LFI-ÉELV du 30 nov ; consultation 10-13 déc"
     },
     {
@@ -290,9 +290,9 @@
       "candidat": "Mikolajczak",
       "parti_ou_mouvement": "Équinoxe (SG-α)",
       "statut": "en lice",
-      "F_arbitre": "-3",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 3)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation ; 6 500 adhérents revendiqués"
     },
     {
@@ -300,9 +300,9 @@
       "candidat": "Rohou",
       "parti_ou_mouvement": "MEI (SG-α)",
       "statut": "en lice",
-      "F_arbitre": "-3",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 3)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation ; précédent Waechter 1995 ✗"
     },
     {
@@ -310,9 +310,9 @@
       "candidat": "Egger",
       "parti_ou_mouvement": "Solution démocratique (SG-α)",
       "statut": "en lice",
-      "F_arbitre": "-3",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 3)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation ; née d’Espoir RIC"
     },
     {
@@ -320,9 +320,9 @@
       "candidat": "Francis Lalanne",
       "parti_ou_mouvement": "France Libre",
       "statut": "déclaré le 19 août 2026",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "inéligibilité expirée oct 2026 ; 0,59 % aux législatives 2022"
     },
     {
@@ -330,8 +330,8 @@
       "candidat": "Mathieu",
       "parti_ou_mouvement": "SG-β",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
       "meta": "0",
       "note": "arbitré par dérogation ; 12 000 km à vélo depuis avril"
     },
@@ -340,8 +340,8 @@
       "candidat": "Billetdoux",
       "parti_ou_mouvement": "SG-β",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
       "meta": "0",
       "note": "arbitré par dérogation ; auteur, ONG, sept 2025"
     },
@@ -350,8 +350,8 @@
       "candidat": "Mlekuz",
       "parti_ou_mouvement": "SG-β",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
       "meta": "0",
       "note": "arbitré par dérogation ; participatif"
     },
@@ -360,8 +360,8 @@
       "candidat": "Bonnal",
       "parti_ou_mouvement": "SG-β",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
       "meta": "0",
       "note": "arbitré par dérogation ; citoyen ; seule micro testée en sondage (1 hypothèse)"
     },
@@ -370,9 +370,9 @@
       "candidat": "Mourguy",
       "parti_ou_mouvement": "UDG (SG-γ)",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation ; déjà candidat en 2007"
     },
     {
@@ -380,9 +380,9 @@
       "candidat": "Herlin",
       "parti_ou_mouvement": "SG-γ",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation ; économiste"
     },
     {
@@ -390,9 +390,9 @@
       "candidat": "Legendre",
       "parti_ou_mouvement": "SG-γ",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation"
     },
     {
@@ -400,9 +400,9 @@
       "candidat": "Dubuisson",
       "parti_ou_mouvement": "SG-γ",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation"
     },
     {
@@ -410,9 +410,9 @@
       "candidat": "Collovati",
       "parti_ou_mouvement": "SG-γ",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation"
     },
     {
@@ -420,9 +420,9 @@
       "candidat": "Chevé",
       "parti_ou_mouvement": "SG-γ",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "-1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(− 1)",
       "note": "arbitré par dérogation ; déclaration la plus floue du recensement"
     },
     {
@@ -430,9 +430,9 @@
       "candidat": "Durif",
       "parti_ou_mouvement": "SG-δ+ε",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "+1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(+ 1)",
       "note": "arbitré par dérogation ; 2017 ✗"
     },
     {
@@ -440,9 +440,9 @@
       "candidat": "Tinland",
       "parti_ou_mouvement": "SG-δ+ε",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "+1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(+ 1)",
       "note": "arbitré par dérogation ; 2017 ✗ 2022 ✗ ; 3e candidature"
     },
     {
@@ -450,9 +450,9 @@
       "candidat": "Revillon d’Apreval",
       "parti_ou_mouvement": "REVODEMO (SG-δ+ε)",
       "statut": "en lice",
-      "F_arbitre": "-4",
-      "F_suggestion": "-4",
-      "meta": "+1",
+      "F_arbitre": "(− 4)",
+      "F_suggestion": "(− 4)",
+      "meta": "(+ 1)",
       "note": "arbitré par dérogation ; quasi introuvable"
     }
   ]
