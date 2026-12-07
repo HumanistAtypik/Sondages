@@ -29,7 +29,7 @@ Pronostiquer des scrutins (en cours : la présidentielle française de 2027) ave
 3. **Clause de judiciosité** : les règles gravées s’appliquent partout, lorsque possible ; tout cas de judiciosité potentielle d’application se demande, il ne s’exécute pas d’office.
 4. **Aucune écriture sans sa commande.**
 5. **Axiome de perpectivation** (énoncé par @HumanistAtypik le 7 décembre 2026, gravé partout sur sa commande) : « chaque donnée est un paradigme sémiotico-informatique de toutes les autres. toutes ! donc si je tire un nœud de la toile cosmique, tout est perpectivé par cette actualisation de nœud, chacun en ce qui le concerne » — tout nœud tiré re-perpectivé la table @F tout entière, chaque entrée en ce qui la concerne ; fondement des règles 1 et 2. « perpectivé » est sa frappe néologique, jamais à corriger.
-6.5. **Anti-accumulation des suspends (commande du 7 décembre 2026, « ici + gh »)** : rien du chantier ne croupit non consigné — tout suspend se consigne (Apprentissages, canevas, dépôt) ou se parque en sine die consigné comme tel ; relances sans omission ni harcèlement (une insistance aux moments utiles, pas à chaque tour).
+6. **Anti-accumulation des suspends (commande du 7 décembre 2026, « ici + gh »)** : rien du chantier ne croupit non consigné — tout suspend se consigne (Apprentissages, canevas, dépôt) ou se parque en sine die consigné comme tel ; relances sans omission ni harcèlement (une insistance aux moments utiles, pas à chaque tour).
 ## Artefact étendard
 
 Le téléo-objet du fil est porté vers l’extérieur par les deux objets, le canevas et ce dépôt (arbitré le 7 décembre 2026) ; la réévaluation de cette question est notée sine die (questions-a-creuser.md).
