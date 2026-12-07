@@ -1,26 +1,26 @@
 # L’échelle @F · docimologie des fiabilités arbitrées
 
-Gravée le 7 décembre 2026 à partir des arbitrages d’@HumanistAtypik (présidentielle 2027). L’axe de fiabilité de sa docimologie triternaire, de −4 à +4.
+Gravée le 7 décembre 2026 à partir des arbitrages d’@HumanistAtypik (présidentielle 2027). L’axe de fiabilité de sa docimologie triternaire, de − 4 à + 4.
 
 ## Les neuf quantas
 
 | @F | Sens |
 |---|---|
-| +4 | fiabilité absolue (arrondi assumé) |
-| +3 | fiabilité positive forte |
-| +2 | fiabilité irréductiblement positive |
-| +1 | zéro avec présupposé positif |
+| + 4 | fiabilité absolue (arrondi assumé) |
+| + 3 | fiabilité positive forte |
+| + 2 | fiabilité irréductiblement positive |
+| + 1 | zéro avec présupposé positif |
 | 0 | indicibilité paritaire, paradoxe quantique |
-| −1 | zéro avec présupposé négatif |
-| −2 | quantum d’infiabilité le plus fortement relatif restant distinctement hors du pôle de doute central |
-| −3 | infiabilité vraisemblable |
-| −4 | infiabilité absolue (arrondi assumé) |
+| − 1 | zéro avec présupposé négatif |
+| − 2 | quantum d’infiabilité le plus fortement relatif restant distinctement hors du pôle de doute central |
+| − 3 | infiabilité vraisemblable |
+| − 4 | infiabilité absolue (arrondi assumé) |
 
 La colonne « calibration en probabilités » qui figurait ici était dérivée de l’agent, source introuvable dans le système ; signalée par lui le 7 décembre 2026 (« à titre exceptionnel, tu as raison »), retirée le même jour, en cohérence avec son retrait du canevas ; l’expression probabiliste d’@F procède désormais du développement de versant unique ci-dessous, et le recalibrage @F → p (Brier) n’advient qu’après le scrutin (question sine die n°2, questions-a-creuser.md).
 
 ## Le développement de versant unique d’un axe quanto-sémiotique (posé par @HumanistAtypik le 7 décembre 2026, systematisé partout sur sa commande du même jour)
 
-Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » homophone en « même », espacements des signes moins normalisés) : « tu vas même systematiser partout en détaillant bien l’idée que tout axe quanto-sémiotique dont l’on actualise uniquement l’un des deux versants à partir de son pôle quantique médian est à formuler avec "pôle potentialisé<>ex-pôle médian antipôlarisément actualisé >< antépôle extrême du versant déjà actuel impotentialisé", soit par exemple @F qui deviendrait 0 à 8 par méta-désaisie focale externe, onto-inaltérante, de l’activation de son versant d’infiabilité se traduisant par une assimilation perspective de −4 jusqu’à 0 se notant "(−4)<>0" »
+Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » homophone en « même » ; les espaces entre le signe et le chiffre sont de lui, jamais détruits : « Ne détruis pas les espaces jamais entre le signe et le chiffre. », sa commande du même soir) : « tu vas même systematiser partout en détaillant bien l’idée que tout axe quanto-sémiotique dont l’on actualise uniquement l’un des deux versants à partir de son pôle quantique médian est à formuler avec "pôle potentialisé<>ex-pôle médian antipôlarisément actualisé >< antépôle extrême du versant déjà actuel impotentialisé", soit par exemple @F qui deviendrait 0 à 8 par méta-désaisie focale externe, onto-inaltérante, de l’activation de son versant d’infiabilité se traduisant par une assimilation perspective de − 4 jusqu’à 0 se notant "(− 4)<>0" »
 
 **Le principe** : tout axe quanto-sémiotique dont on actualise uniquement l’un des deux versants, à partir de son pôle quantique médian, se formule avec trois termes reliés par deux liens asymétriques : **« pôle potentialisé<>ex-pôle médian antipôlarisément actualisé >< antépôle extrême du versant déjà actuel impotentialisé »**.
 
@@ -30,24 +30,24 @@ Son énoncé, ses mots intacts (dictée vocale, coquilles corrigées : « mm » 
 - **Méta-désaisie** : le lâcher a lieu au niveau méta : il porte sur l’activation de l’axe, jamais sur son être.
 - **Focale** : la désaisie vise ce versant seul, rien d’autre.
 - **Externe** : l’opération vient du dehors de l’axe, sans le modifier de l’intérieur.
-- **Onto-inaltérante** : l’être de l’axe demeure inaltéré : @F reste @F, ses neuf quantas intacts, sa clause d’autorisation entre −4 et +1 entière ; ses mots du même jour : « laisse le −4 intact dans les deux cas ».
-- **Pôle potentialisé** : le pôle extrême du versant non actualisé, laissé intact en potentialité, jamais renuméroté ; pour @F : −4.
-- **« <> », le lien de potentialisation** : relie le pôle potentialisé à l’ex-pôle médian actualisé ; il porte l’assimilation perspective du versant non activé, perspectivement contenu au pôle d’origine de l’axe développé ; pour @F : « (−4)<>0 », assimilation perspective de −4 jusqu’à 0.
+- **Onto-inaltérante** : l’être de l’axe demeure inaltéré : @F reste @F, ses neuf quantas intacts, sa clause d’autorisation entre (− 4) et (+ 1) entière ; ses mots du même jour : « laisse le − 4 intact dans les deux cas ».
+- **Pôle potentialisé** : le pôle extrême du versant non actualisé, laissé intact en potentialité, jamais renuméroté ; pour @F : (− 4).
+- **« <> », le lien de potentialisation** : relie le pôle potentialisé à l’ex-pôle médian actualisé ; il porte l’assimilation perspective du versant non activé, perspectivement contenu au pôle d’origine de l’axe développé ; pour @F : « (− 4)<>0 », assimilation perspective de − 4 jusqu’à 0.
 - **Ex-pôle médian antipôlarisément actualisé** : le pôle quantique médian cesse d’être médian ; il s’actualise en pôle, antipôlarisément : antipôle du pôle potentialisé, origine de l’axe développé ; pour @F : 0.
 - **« >< », le lien de développement** : relie l’ex-pôle médian actualisé à l’antépôle impotentialisé ; il porte le développement du versant activé en axe tout entier ; pour @F : de 0 vers 8.
-- **Antépôle extrême du versant déjà actuel impotentialisé** : l’extrême du versant activé (déjà actuel par l’opération même), expulsé de la potentialité dans l’actuel, posé comme pôle structurel de l’axe développé ; l’absoluité du pôle demeure inatteignable mais inniable, le fondement l’énonce (« 0/8 et 8/8 ») ; pour @F : +4, antépôle de l’axe 0 à 8.
+- **Antépôle extrême du versant déjà actuel impotentialisé** : l’extrême du versant activé (déjà actuel par l’opération même), expulsé de la potentialité dans l’actuel, posé comme pôle structurel de l’axe développé ; l’absoluité du pôle demeure inatteignable mais inniable, le fondement l’énonce (« 0/8 et 8/8 ») ; pour @F : (+ 4), antépôle de l’axe 0 à 8.
 
-**L’exemple canonique, @F** : @F (−4 à +4) devient 0 à 8 par méta-désaisie focale externe, onto-inaltérante, de l’activation de son versant d’infiabilité : le versant d’infiabilité n’est plus activé, il demeure intact en potentialité, assimilé perspectivement de −4 jusqu’à 0, noté « (−4)<>0 » ; le versant de fiabilité se développe seul, de son pôle quantique médian jusqu’à son extrême, en l’axe 0 à 8 : « c’est juste le versant 0-4 qui se développe en 0-8 », ses mots du même jour.
+**L’exemple canonique, @F** : @F ((− 4) à (+ 4)) devient 0 à 8 par méta-désaisie focale externe, onto-inaltérante, de l’activation de son versant d’infiabilité : le versant d’infiabilité n’est plus activé, il demeure intact en potentialité, assimilé perspectivement de − 4 jusqu’à 0, noté « (− 4)<>0 » ; le versant de fiabilité se développe seul, de son pôle quantique médian jusqu’à son extrême, en l’axe 0 à 8 : « c’est juste le versant 0-4 qui se développe en 0-8 », ses mots du même jour.
 
-**Arbitrages du même jour, ses réponses au QCM** : la correspondance fine des quantas intermédiaires du versant développé : ×2 (+1→2, +2→4, +3→6), les positions impaires 1, 3, 5, 7 n’étant jamais omises de l’axe développé (elles demeurent des positions intermédiaires, leur sémiotisation pendant de sa main seule) ; le quanta 0 : indicibilité paritaire, paradoxe quantique, partout (« 2 + "paradoxe quantique" partout », sa réponse), posé dans la table ci-dessus ; l’ancienne sémiotisation « impossible de trancher » cède la place dans les lignes opératoires.
+**Arbitrages du même jour, ses réponses au QCM** : la correspondance fine des quantas intermédiaires du versant développé : ×2 ((+ 1)→2, (+ 2)→4, (+ 3)→6), les positions impaires 1, 3, 5, 7 n’étant jamais omises de l’axe développé (elles demeurent des positions intermédiaires, leur sémiotisation pendant de sa main seule) ; le quanta 0 : indicibilité paritaire, paradoxe quantique, partout (« 2 + "paradoxe quantique" partout », sa réponse), posé dans la table ci-dessus ; l’ancienne sémiotisation « impossible de trancher » cède la place dans les lignes opératoires.
 
 **Renvois** : sujet local « Ma docimologie triternaire » (fondement, occurrences mutuelles) ; canevas du pronostic (section 3) ; sujet « Méthodologie d’évaluation des sondeurs » (Pronostic France 2027) ; enseignements (21) et (73) du sujet « Règles de rédaction de mes Apprentissages » ; questions-a-creuser.md (recalibrage Brier, sine die).
 
 ## Règles d’émission
 
-- **Quanta nus** : les suggestions et arbitrages s’échangent en quanta nus (« −3 », « +1 »), jamais accompagnés de gloses ; les gloses viennent de lui seul, directement ou par symétrie validée.
-- **Symétrie obligatoire** : dès qu’un quantum est sémiotisé par lui, son miroir se déduit par symétrie (−1 = miroir exact de +1).
-- **Clause d’auto-autorisation** : l’agent ne s’auto-émet qu’entre −4 et +1 ; au-delà de +1, l’estimation requiert l’autorisation du nomothète. La méta-évaluation est plafonnée à +1.
+- **Quanta nus** : les suggestions et arbitrages s’échangent en quanta nus (« − 3 », « + 1 »), jamais accompagnés de gloses ; les gloses viennent de lui seul, directement ou par symétrie validée.
+- **Symétrie obligatoire** : dès qu’un quantum est sémiotisé par lui, son miroir se déduit par symétrie (− 1 = miroir exact de + 1).
+- **Clause d’auto-autorisation** : l’agent ne s’auto-émet qu’entre (− 4) et (+ 1) ; au-delà de (+ 1), l’estimation requiert l’autorisation du nomothète. La méta-évaluation est plafonnée à (+ 1).
 - **Sémiotisation avant chiffrage** : le sens d’abord, le chiffre ensuite.
 
 ## Datation-dérive (instruction d’@HumanistAtypik, 6-7 décembre 2026)
