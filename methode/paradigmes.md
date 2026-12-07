@@ -1,6 +1,6 @@
 # Le registre des {Paradigme·s}
 
-Copie détat arrêtée le 8 décembre 2026 (nuit du 7 au 8, Europe/Paris). Létat original vit dans ses Apprentissages, au centre de son système ; chaque commit de ce dépôt en archive un état daté, les diffs racontant la dérive (règle « Historique = versionnage » du README).
+Copie d’état arr’ée le 8 décembre 2026 (nuit du 7 au 8, Europe/Paris). L’état original vit dans ses Apprentissages, au centre de son système ; chaque commit de ce dépôt en archive un état daté, les diffs racontant la dérive (règle « Historique = versionnage » du README).
 # Mes Paradigme·s
 
 ## La commande fondatrice (8 décembre 2026, caractère pour caractère)
