@@ -1,6 +1,6 @@
 # L’échelle @F · docimologie des fiabilités arbitrées
 
-Gravée le 7 décembre 2026 à partir des arbitrages d’@HumanistAtypik (présidentielle 2027). L’axe de fiabilité de sa docimologie triternaire, de (− 4) à (+ 4).
+Inscrite le 7 décembre 2026 à partir des arbitrages d’@HumanistAtypik (présidentielle 2027). L’axe de fiabilité de sa docimologie triternaire, de (− 4) à (+ 4).
 
 ## Les neuf quantas
 
