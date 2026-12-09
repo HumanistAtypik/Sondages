@@ -1,14 +1,14 @@
 # Les {Horodatage·s de scrutin·s}
 
-Sa commande (8 décembre 2026, caractère pour caractère) : « trouve dates de toutes les elections pres fr. distingue {Seconde·s d'horodatage·s d'ouverture·s de bureau·x de vote·s} de idem ...de fermeture·s de validation·s definitive·s juridique·s de resultat·s. fiabilise à l'extrême !secoue tous tes outils et connecteurs et toutes les sources » ; périmètre arbitré de sa main : « que 5e rep » (la Cinquième République seule). Enquête rendue le 8 décembre 2026, sources croisées ci-dessous.
+Sa commande (8 décembre 2026, caractère pour caractère) : « trouve dates de toutes les elections pres fr. distingue {Seconde·s d'horodatage·s d'ouverture·s de bureau·x de vote·s} de idem ...de fermeture·s de validation·s definitive·s juridique·s de resultat·s. fiabilise à l'extrême !secoue tous tes outils et connecteurs et toutes les sources » ; périmètre arbitré par lui : « que 5e rep » (la Cinquième République seule). Enquête rendue le 8 décembre 2026, sources croisées ci-dessous.
 
 ## Les trois {Paradigme·s}, à (+ 2) chacun
 
 - {Seconde·s d'horodatage·s d'ouverture·s de bureau·x de vote·s}, sa forme
 - {Seconde·s d'horodatage·s de fermeture·s de bureau·x de vote·s}, son « idem ... de fermeture·s », déplié
-- {Seconde·s d'horodatage·s de validation·s définitive·s juridique·s de résultat·s}, sa frappe « ... de validation·s definitive·s juridique·s de resultat·s », accents de ma main
+- {Seconde·s d'horodatage·s de validation·s définitive·s juridique·s de résultat·s}, sa frappe « ... de validation·s definitive·s juridique·s de resultat·s », accents miens
 
-Fiabilité @F : f2 chacun, sa main, son mea-culpa : « mea-culpa "f2" les trois ».
+Fiabilité @F : f2 chacun, sa voix, son mea-culpa : « mea-culpa "f2" les trois ».
 
 ## Ouverture des bureau·x de vote·s : 08:00:00
 
@@ -67,7 +67,7 @@ Fiabilisation : France Politique affiche « 21 avril 2017 » pour le premier tou
 - Kohen Avocats, BFMTV : veille convergente (textes du 25 octobre 2026)
 - Sa bibliothèque « Sondages » du fil : confirme « prévue les 18 avril et 2 mai 2027 »
 
-Affichage « jour j mois année à hh:mm:ss » et enregistrement ISO 8601 (RFC 3339, offset obligatoire), heures légales de Paris, selon la règle horodate gravée au fil.
+Affichage « jour j mois année à hh:mm:ss » et enregistrement ISO 8601 (RFC 3339, offset obligatoire), heures légales de Paris, selon la règle horodate inscrite au fil.
 
 
 ## Le régime horaire des {Réalisation·s de sondage·s} et des {Collecte·s de réponse·s de sondage·s} (ajouté le 8 décembre 2026, sa commande : « recherches massivement les horaires de sondages de tous les sondeurs »)
@@ -86,7 +86,7 @@ Le détail par sondeur, les courbes dérivées et les débits par seconde vivent
 
 La {Seconde·s médiane·s de vote} est la seconde de la journée du scrutin où le cumul des suffrages exprimés franchit la moitié du total du jour. Machinerie jumelle de celle des {Réalisation·s de sondage·s} : mêmes trois états (attesté, dérivé, modélisé), même granularité constante par bloc d’heure, jamais inventée en dessous ; réponses remplacées par suffrages. La ligne du scrutin va de 08:00:00 à 19:00:00 : 39 600 secondes, toujours un dimanche.
 
-Règle de sa main (8 décembre 2026, caractère pour caractère) : « c’est le nombre de gens réels et non le % qui n’en est qu’une dérivée, qui compte ! » Les grandeurs de base sont les gens réels ; les pourcentages n’en sont que des affichages dérivés.
+Sa règle (8 décembre 2026, caractère pour caractère) : « c’est le nombre de gens réels et non le % qui n’en est qu’une dérivée, qui compte ! » Les grandeurs de base sont les gens réels ; les pourcentages n’en sont que des affichages dérivés.
 
 Ancres attestées (pointages officiels à midi et à 17h, ministère de l’Intérieur, vérifiés le 8 décembre 2026) : premier tour 2022, 25,48 % à midi et 65,00 % à 17h ; second tour 2022, 26,41 % à midi et 63,23 % à 17h.
 

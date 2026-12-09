@@ -13,7 +13,7 @@ Consolidée à l’issue de scrutins réels (quatre présidentielles brésilienn
 
 ## Protocole opérationnel
 
-0. **Adossement préalable** : revue de l’état établi de l’intelligence sur l’évaluation des sondages avant toute gravure de méthode.
+0. **Adossement préalable** : revue de l’état établi de l’intelligence sur l’évaluation des sondages avant toute écriture de méthode.
 1. **Normalisation en votes valides**, base de publication vérifiée sondage par sondage.
 2. **Pondération** = note de fiabilité × taille d’échantillon × récence (demi-vie 14 jours, calibrée Brésil, non calibrée France).
 3. **Repli bayésien** (k = 2) des biais par sondeur et par tour ; plafond de poids pour les sondeurs sans historique.

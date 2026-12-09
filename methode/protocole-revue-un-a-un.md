@@ -12,7 +12,7 @@ Remis sur le métier le 7 décembre 2026 sur commande d’@HumanistAtypik, aprè
 
 1. Recherche ciblée avant toute suggestion ; l’état présent prime l’histoire (décomptes, déclarations, faits récents).
 2. Sémiotisation en mots avant chiffrage.
-3. Suggestion en quanta nus sur l’échelle @F ; jamais de gloses de la main de l’agent.
+3. Suggestion en quanta nus sur l’échelle @F ; jamais de gloses de la part de l’agent.
 4. Méta-évaluation de (− 4) à (+ 1) (clause d’auto-autorisation, plafond (+ 1)).
 5. Arbitrage du nomothète en quanta nus ; toute divergence suggestion/arbitrage consignée telle quelle.
 6. Heuristique des noms inconnus : jamais entendu ⇒ plafond (− 2) ; majorité des cas (− 3) (méta (− 1)) ; souvent (− 4) (méta (+ 2), émissible par lui seul).
